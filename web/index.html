@@ -1,0 +1,1401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="CropsNH breeding paths for GTNH." />
+<meta property="og:title" content="CropsNH breeding paths" />
+<meta property="og:description" content="Shortest CropsNH breeding paths for GTNH." />
+<meta property="og:type" content="website" />
+<title>CropsNH breeding paths</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="5" fill="%234a7234"/></svg>'>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.33.1/cytoscape.min.js"></script>
+<style>
+  :root{
+    --soil-deep:#110e0b;
+    --soil:#171310;
+    --soil-raised:#211c17;
+    --soil-surface:#2a241e;
+    --rule:#3a3228;
+    --rule-light:#4d4338;
+    --ink:#ece4d4;
+    --ink-dim:#a89f8f;
+    --ink-muted:#756c62;
+    --leaf:#7aab52;
+    --leaf-bright:#96c46a;
+    --leaf-dim:#4a7234;
+    --leaf-deep:#2f4a24;
+    --pool:#4d9199;
+    --pool-bright:#6eb5bc;
+    --pool-dim:#356870;
+    --pool-deep:#264850;
+    --accent:#c9953a;
+    --accent-dim:#96702a;
+    --target-ink:#1a140f;
+    --stone:#6b5d52;
+    --stone-dim:#52463d;
+    --edge-det:#8a7d6e;
+    --edge-pool:var(--pool);
+    --machine:#8f5c72;
+    --machine-bright:#c4899f;
+    --machine-ink:#f5e8ee;
+    --danger:#c45c4a;
+    --focus:var(--pool-bright);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;background:var(--soil);color:var(--ink);
+    font-family:system-ui,Segoe UI,sans-serif;font-size:14px;}
+  #app{display:flex;flex-direction:column;height:100%;}
+
+  header{
+    padding:18px 24px 14px;border-bottom:1px solid var(--rule);
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:18px;
+    background:linear-gradient(180deg,var(--soil-raised) 0%,var(--soil) 100%);
+  }
+  header h1{
+    font-size:22px;font-weight:600;margin:0;
+    color:var(--ink);
+  }
+  header .tagline{
+    font-size:13px;color:var(--ink-dim);margin:0;max-width:36em;line-height:1.4;
+  }
+
+  .controls{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;
+    padding:14px 24px;border-bottom:1px solid var(--rule);
+    background:var(--soil-raised);
+  }
+  .controls label{
+    font-size:11px;font-weight:600;color:var(--ink-muted);
+    text-transform:uppercase;letter-spacing:0.04em;
+  }
+  select, button, input[type="text"]{
+    background:var(--soil);color:var(--ink);border:1px solid var(--rule-light);
+    border-radius:6px;padding:8px 11px;
+    font-family:inherit;font-size:13px;
+    transition:border-color 0.15s,background 0.15s;
+  }
+  select:hover, input[type="text"]:hover{border-color:var(--pool-dim);}
+  select{min-width:220px;}
+  input[type="text"]{width:100%;}
+  input[type="text"]::placeholder{color:var(--ink-muted);}
+  .have-add-wrap{
+    display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;
+    padding:6px;background:var(--soil);border:1px solid var(--rule);border-radius:6px;
+  }
+  .have-search-wrap{position:relative;flex:1;min-width:160px;}
+  .have-add-wrap select{flex:0 1 200px;min-width:140px;margin:0;}
+  .have-add-wrap input[type="text"]{margin:0;}
+  .have-search-results{
+    position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px 0;
+    list-style:none;max-height:220px;overflow-y:auto;z-index:20;
+    background:var(--soil-surface);border:1px solid var(--rule-light);border-radius:6px;
+    box-shadow:0 10px 28px rgba(0,0,0,0.45);
+  }
+  .have-search-results[hidden]{display:none;}
+  .have-search-results li{
+    padding:7px 11px;font-size:13px;cursor:pointer;
+  }
+  .have-search-results li:hover,
+  .have-search-results li.active{background:var(--leaf-deep);color:var(--ink);}
+  .control-group{display:flex;flex-direction:column;gap:5px;}
+  .control-group-wide{flex:1;min-width:260px;max-width:480px;}
+  .control-group .hint{font-size:11px;color:var(--ink-muted);text-transform:none;letter-spacing:0;font-weight:400;}
+  .have-panel{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px;
+    min-height:40px;padding:8px 10px;
+    background:var(--soil);border:1px solid var(--rule);border-radius:6px;
+  }
+  .have-panel .have-empty{color:var(--ink-muted);font-size:12px;}
+  .have-chip{
+    display:inline-flex;align-items:center;gap:5px;
+    background:var(--leaf-deep);color:var(--ink);border:1px solid var(--leaf-dim);
+    border-radius:5px;padding:4px 8px 4px 10px;font-size:12px;cursor:pointer;
+    font-family:inherit;font-weight:500;
+    transition:background 0.15s,border-color 0.15s;
+  }
+  .have-chip:hover{background:var(--danger);border-color:#9a4035;}
+  .have-chip .chip-remove{font-size:15px;line-height:1;opacity:0.85;font-weight:400;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+  .btn-row button{font-size:12px;padding:5px 10px;}
+  button.btn-muted{border-color:var(--rule-light);color:var(--ink-dim);}
+  button.btn-muted:hover{background:var(--soil-surface);border-color:var(--rule);}
+  #route-hint{font-size:12px;color:var(--ink-dim);max-width:340px;line-height:1.45;}
+  #route-hint.warn{color:var(--accent);}
+  button{
+    cursor:pointer;border-color:var(--leaf-dim);color:var(--ink);
+    font-weight:500;
+  }
+  button:hover{background:var(--leaf-deep);border-color:var(--leaf);}
+  button:focus-visible, select:focus-visible, input:focus-visible{
+    outline:2px solid var(--focus);outline-offset:2px;
+  }
+  #crop-tooltip{
+    position:fixed;z-index:100;pointer-events:none;
+    max-width:320px;padding:11px 13px;
+    background:var(--soil-surface);border:1px solid var(--rule-light);border-radius:6px;
+    box-shadow:0 12px 32px rgba(0,0,0,0.55);
+    font-size:12px;line-height:1.5;
+  }
+  #crop-tooltip[hidden]{display:none;}
+  #crop-tooltip .tip-title{
+    font-size:14px;font-weight:600;color:var(--accent);margin:0 0 8px;
+  }
+  #crop-tooltip .tip-section{margin-bottom:8px;}
+  #crop-tooltip .tip-section:last-child{margin-bottom:0;}
+  #crop-tooltip .tip-section strong{
+    display:block;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;
+    color:var(--pool-bright);margin-bottom:4px;
+  }
+  #crop-tooltip ul{margin:0;padding-left:16px;}
+  #crop-tooltip .tip-empty{margin:0;color:var(--ink-muted);font-style:italic;}
+  #data-status{font-size:11px;color:var(--ink-muted);}
+  #data-status.warn{color:var(--accent);}
+
+  main{flex:1;display:flex;min-height:0;}
+  #cy{flex:1;background:
+      radial-gradient(ellipse 90% 60% at 50% 0%, #1e2a22 0%, transparent 55%),
+      radial-gradient(ellipse 70% 50% at 80% 100%, #152428 0%, transparent 50%),
+      linear-gradient(180deg,var(--soil-deep),var(--soil));}
+
+  aside{
+    width:268px;border-left:1px solid var(--rule);background:var(--soil-raised);
+    padding:18px 16px;overflow-y:auto;font-size:13px;line-height:1.55;
+  }
+  aside h2{
+    font-size:15px;margin:0 0 12px;
+    color:var(--ink);font-weight:600;
+  }
+  .legend-row{display:flex;align-items:center;gap:8px;margin-bottom:8px;color:var(--ink-dim);font-size:12px;}
+  .swatch{width:14px;height:14px;border-radius:3px;flex:none;}
+  .swatch.crop{background:var(--leaf-dim);}
+  .swatch.target{background:var(--accent);}
+  .swatch.owned{border:2px solid var(--leaf-bright);background:var(--soil);}
+  .swatch.unresolved{background:var(--leaf-dim);border:2px dashed var(--danger);}
+  .swatch.recipe{background:var(--stone);transform:rotate(45deg);width:12px;height:12px;}
+  .swatch.recipe-machine{background:var(--machine);transform:rotate(45deg);width:12px;height:12px;border:2px dashed var(--danger);}
+  .swatch.pool{background:var(--pool);border-radius:50%;width:16px;height:11px;}
+  .legend-warn{color:var(--danger);font-size:12px;line-height:1.45;margin-top:4px;}
+
+  #info{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);}
+  #info .empty{color:var(--ink-muted);}
+  #info h3{font-size:14px;font-weight:600;margin:0 0 6px;color:var(--accent);}
+  #info ul{margin:6px 0 0;padding-left:18px;}
+  #info code{font-size:11px;}
+
+  #odds-panel{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule);}
+  #odds-panel h2{font-size:15px;font-weight:600;margin:0 0 8px;color:var(--ink);}
+  #odds-summary{font-size:12.5px;line-height:1.55;}
+  #odds-summary .empty{color:var(--ink-muted);}
+  #odds-summary .odds-row{margin-bottom:10px;}
+  .odds-fraction{color:var(--accent);font-weight:600;}
+  #odds-summary .odds-detail{color:var(--ink-muted);font-size:11px;}
+  .odds-detail{color:var(--ink-muted);font-size:11px;}
+  .odds-outcomes{margin:6px 0 0;padding-left:18px;font-size:12px;}
+  .odds-outcomes li{margin-bottom:3px;}
+
+  footer{
+    padding:9px 24px;border-top:1px solid var(--rule);background:var(--soil-raised);
+    font-size:11px;color:var(--ink-muted);line-height:1.5;
+  }
+  footer a{color:var(--pool-bright);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  .starter-caveat{
+    font-size:12px;color:var(--accent);margin:6px 0 0;line-height:1.4;
+  }
+  .starter-caveat[hidden]{display:none;}
+
+  #data-version{display:block;margin-bottom:4px;}
+
+  @media (max-width: 720px){
+    aside{display:none;}
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>CropsNH breeding paths</h1>
+    <p class="tagline">NEI dump data, not your save. First visit loads demo seeds; add yours.</p>
+  </header>
+
+  <div class="controls">
+    <div class="control-group control-group-wide">
+      <label for="target-search">Target seed</label>
+      <div class="have-search-wrap">
+        <input type="text" id="target-search" placeholder="Search target crop..." autocomplete="off" spellcheck="false" />
+        <ul id="target-search-results" class="have-search-results" hidden></ul>
+      </div>
+      <select id="crop-select" hidden tabindex="-1" aria-hidden="true"></select>
+    </div>
+    <div class="control-group control-group-wide">
+      <label for="have-search">Seeds you have</label>
+      <span class="hint">Search, dropdown, or Shift+click a crop on the graph</span>
+      <div class="have-add-wrap">
+        <div class="have-search-wrap">
+          <input type="text" id="have-search" placeholder="Search seeds to add..." autocomplete="off" spellcheck="false" />
+          <ul id="have-search-results" class="have-search-results" hidden></ul>
+        </div>
+        <select id="have-add-select" aria-label="Add seed from list">
+          <option value="">Pick from list...</option>
+        </select>
+      </div>
+      <div id="have-panel" class="have-panel">
+        <span class="have-empty">No seeds yet.</span>
+      </div>
+      <p id="starter-caveat" class="starter-caveat" hidden>
+        Default starting inventory: wheat, potato, carrot, rice, soybean. Clear and add yours.
+      </p>
+      <div class="btn-row">
+        <button id="clear-have-btn" type="button" class="btn-muted">Clear all</button>
+      </div>
+    </div>
+    <button id="reset-btn" type="button">Reset view</button>
+    <span id="route-hint"></span>
+    <span id="data-status">Loading...</span>
+  </div>
+
+  <main>
+    <div id="cy"></div>
+    <aside>
+      <h2>Legend</h2>
+      <div class="legend-row"><span class="swatch crop"></span> Crop</div>
+      <div class="legend-row"><span class="swatch target"></span> Target</div>
+      <div class="legend-row"><span class="swatch owned"></span> In your list</div>
+      <div class="legend-row"><span class="swatch recipe"></span> Recipe (sticks)</div>
+      <div class="legend-row"><span class="swatch recipe-machine"></span> Breeding machine</div>
+      <div class="legend-row"><span class="swatch pool"></span> Pool (1/N)</div>
+      <div class="legend-row"><span class="swatch unresolved"></span> Missing from dump</div>
+
+      <div id="odds-panel">
+        <h2>Pool odds</h2>
+        <div id="odds-summary" class="empty">Add seeds first.</div>
+      </div>
+
+      <div id="info"><div class="empty">Click a recipe or pool node.</div></div>
+    </aside>
+  </main>
+
+  <footer>
+    <span id="data-version"></span>
+    Data from NEI dumps.
+    <a href="https://github.com/GTNewHorizons/CropsNH" target="_blank" rel="noopener">CropsNH source</a>
+    <span id="report-link-wrap"></span>
+  </footer>
+</div>
+<div id="crop-tooltip" hidden></div>
+
+<script>
+// Sample graph when graph.json is missing.
+const FALLBACK_GRAPH = {"crops": {"cropsnh:carrot": {"id": "cropsnh:carrot", "name": "Carrot", "unlocalisedName": "crop.cropsnh.carrot", "soilType": "Farmland", "tier": 1, "growthDuration": "6", "growthRequirements": "", "dropTable": "carrot_item", "unresolved": false}, "cropsnh:potato": {"id": "cropsnh:potato", "name": "Potato", "unlocalisedName": "crop.cropsnh.potato", "soilType": "Farmland", "tier": 1, "growthDuration": "6", "growthRequirements": "", "dropTable": "potato_item", "unresolved": false}, "cropsnh:wheat": {"id": "cropsnh:wheat", "name": "Wheat", "unlocalisedName": "crop.cropsnh.wheat", "soilType": "Farmland", "tier": 1, "growthDuration": "6", "growthRequirements": "", "dropTable": "wheat_item", "unresolved": false}, "cropsnh:rice": {"id": "cropsnh:rice", "name": "Rice", "unlocalisedName": "crop.cropsnh.rice", "soilType": "Farmland", "tier": 1, "growthDuration": "6", "growthRequirements": "", "dropTable": "rice_item", "unresolved": false}, "cropsnh:soybean": {"id": "cropsnh:soybean", "name": "Soybean", "unlocalisedName": "crop.cropsnh.soybean", "soilType": "Farmland", "tier": 1, "growthDuration": "6", "growthRequirements": "", "dropTable": "soybean_item", "unresolved": false}, "cropsnh:sweetcorn": {"id": "cropsnh:sweetcorn", "name": "Sweetcorn", "unlocalisedName": "crop.cropsnh.sweetcorn", "soilType": "Farmland", "tier": 2, "growthDuration": "8", "growthRequirements": "", "dropTable": "sweetcorn_item", "unresolved": false}, "cropsnh:hops": {"id": "cropsnh:hops", "name": "Hops", "unlocalisedName": "crop.cropsnh.hops", "soilType": "Farmland", "tier": 3, "growthDuration": "10", "growthRequirements": "Min light level 9", "dropTable": "hops_item", "unresolved": false}, "cropsnh:grapes": {"id": "cropsnh:grapes", "name": "Grapes", "unlocalisedName": "crop.cropsnh.grapes", "soilType": "Farmland", "tier": 3, "growthDuration": "10", "growthRequirements": "", "dropTable": "grapes_item", "unresolved": false}, "cropsnh:coffee": {"id": "cropsnh:coffee", "name": "Coffee", "unlocalisedName": "crop.cropsnh.coffee", "soilType": "Farmland", "tier": 4, "growthDuration": "14", "growthRequirements": "Requires biome: Jungle", "dropTable": "coffee_item", "unresolved": false}}, "deterministicRecipes": [{"id": "det_0", "type": "deterministic", "output": "cropsnh:sweetcorn", "parents": ["cropsnh:carrot", "cropsnh:potato"], "conditions": ["Requires full sunlight"]}, {"id": "det_1", "type": "deterministic", "output": "cropsnh:hops", "parents": ["cropsnh:sweetcorn", "cropsnh:rice"], "conditions": ["Min light level 9"]}, {"id": "det_2", "type": "deterministic", "output": "cropsnh:coffee", "parents": ["cropsnh:grapes", "cropsnh:hops"], "conditions": ["Requires biome: Jungle"]}], "pools": {"pool_basic_grains": {"id": "pool_basic_grains", "name": "Basic Grains", "members": ["cropsnh:wheat", "cropsnh:rice", "cropsnh:soybean"]}, "pool_tier_2_fruit": {"id": "pool_tier_2_fruit", "name": "Tier 2 Fruit", "members": ["cropsnh:sweetcorn", "cropsnh:hops", "cropsnh:grapes"]}}};
+
+let GRAPH = null;
+let cy = null;
+let HAS_PARENTS = null;
+let RECIPES_BY_OUTPUT = null;
+let POOLS_BY_MEMBER = null;
+let HAVE_SET = new Set();
+let haveSearchActive = -1;
+let targetSearchActive = -1;
+
+// GitHub repo URL for the footer issue link, e.g. https://github.com/you/cropsnh_maps
+const SITE_REPO = 'https://github.com/hpthatchfield/cropsnh_maps';
+
+const STORAGE_KEY = 'cropsnh-paths-v1';
+const COMMON_STARTER_IDS = [
+  'cropsnh:wheat', 'cropsnh:potato', 'cropsnh:carrot',
+  'cropsnh:rice', 'cropsnh:soybean',
+];
+
+function hideStarterCaveat(){
+  const el = document.getElementById('starter-caveat');
+  if(el) el.hidden = true;
+}
+
+function showStarterCaveat(){
+  const el = document.getElementById('starter-caveat');
+  if(el) el.hidden = false;
+}
+
+function normalize(s){ return (s||'').trim().toLowerCase(); }
+
+function recipeIsMachineOnly(conditions){
+  return !!(conditions && conditions.some(c => /breeding machine only/i.test(c)));
+}
+
+function formatCondition(c){
+  if(!c) return '';
+  if(/breeding machine only/i.test(c)) return 'Breeding machine only';
+  if(c.includes('MachineBreedingCatalystRequirement')) return 'Needs catalyst items (check NEI)';
+  if(c.startsWith('new ') && c.includes('Requirement')) return 'Extra items required (check NEI)';
+  return c;
+}
+
+function buildHasParentsSet(graph){
+  const hasParents = new Set();
+  for(const r of graph.deterministicRecipes){
+    hasParents.add(r.output);
+  }
+  for(const pool of Object.values(graph.pools)){
+    for(const m of pool.members){
+      hasParents.add(m);
+    }
+  }
+  return hasParents;
+}
+
+function buildCropReferenceIndexes(graph){
+  const recipesByOutput = new Map();
+  for(const r of graph.deterministicRecipes){
+    if(!recipesByOutput.has(r.output)) recipesByOutput.set(r.output, []);
+    recipesByOutput.get(r.output).push(r);
+  }
+  const poolsByMember = new Map();
+  for(const pool of Object.values(graph.pools)){
+    for(const m of pool.members){
+      if(!poolsByMember.has(m)) poolsByMember.set(m, []);
+      poolsByMember.get(m).push(pool);
+    }
+  }
+  return { recipesByOutput, poolsByMember };
+}
+
+// weed, migrator, get rid of non-crops
+const NON_PICKABLE_CROPS = new Set([
+  'cropsnh:migrator',
+  'cropsnh:weed',
+]);
+
+function isPickableCrop(c){
+  return c && !c.unresolved && !NON_PICKABLE_CROPS.has(c.id);
+}
+
+function sortedCrops(graph){
+  return Object.values(graph.crops)
+    .filter(isPickableCrop)
+    .sort((a,b) => (a.tier ?? 99) - (b.tier ?? 99) || a.name.localeCompare(b.name));
+}
+
+function populateSelect(graph){
+  const select = document.getElementById('crop-select');
+  select.innerHTML = '';
+  for(const c of sortedCrops(graph)){
+    const opt = document.createElement('option');
+    opt.value = c.id;
+    opt.textContent = (c.tier != null ? `T${c.tier} ` : '') + c.name;
+    select.appendChild(opt);
+  }
+}
+
+const DEFAULT_TARGET_ID = 'cropsnh:coffee';
+
+function pickDefaultTarget(graph){
+  const c = graph.crops[DEFAULT_TARGET_ID];
+  if(c && isPickableCrop(c)) return DEFAULT_TARGET_ID;
+  const byName = sortedCrops(graph).find(x => x.name === 'Coffee');
+  if(byName) return byName.id;
+  const sorted = sortedCrops(graph);
+  return sorted.length ? sorted[sorted.length - 1].id : '';
+}
+
+function pickDemoTarget(graph, haveSet){
+  const steps = computeStepsFromHave(graph, haveSet);
+  if(steps.has(DEFAULT_TARGET_ID)) return DEFAULT_TARGET_ID;
+  let best = null;
+  let bestTier = -1;
+  for(const c of sortedCrops(graph)){
+    if(!steps.has(c.id)) continue;
+    const tier = c.tier ?? 0;
+    if(tier > bestTier){
+      bestTier = tier;
+      best = c.id;
+    }
+  }
+  return best || pickDefaultTarget(graph);
+}
+
+function loadPersistedState(graph){
+  const params = new URLSearchParams(location.search);
+  if(params.has('target') || params.has('have')){
+    return {
+      target: params.get('target') || null,
+      have: (params.get('have') || '').split(',').filter(Boolean)
+        .filter(id => graph.crops[id]),
+      fromPreset: false,
+    };
+  }
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(raw !== null){
+      const o = JSON.parse(raw);
+      return {
+        target: o.target || null,
+        have: (o.have || []).filter(id => graph.crops[id]),
+        fromPreset: false,
+      };
+    }
+  }catch(e){}
+  return { target: null, have: [], fromPreset: true };
+}
+
+function persistState(){
+  try{
+    const target = document.getElementById('crop-select').value;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      target,
+      have: [...HAVE_SET],
+    }));
+  }catch(e){}
+  updateShareUrl();
+}
+
+function updateShareUrl(){
+  const target = document.getElementById('crop-select').value;
+  const have = [...HAVE_SET].sort().join(',');
+  const params = new URLSearchParams();
+  if(target) params.set('target', target);
+  if(have) params.set('have', have);
+  const qs = params.toString();
+  history.replaceState(null, '', qs ? `${location.pathname}?${qs}` : location.pathname);
+}
+
+function applyCommonStarters(){
+  for(const id of COMMON_STARTER_IDS){
+    const c = GRAPH.crops[id];
+    if(c && isPickableCrop(c)) HAVE_SET.add(id);
+  }
+}
+
+function clearInventory(){
+  HAVE_SET.clear();
+  hideStarterCaveat();
+  populateHaveAddSelect(GRAPH);
+  hideHaveSearchResults();
+  renderHavePanel();
+  render(getTargetId());
+  persistState();
+}
+
+function getTargetId(){
+  return document.getElementById('crop-select').value;
+}
+
+function setTargetId(id){
+  const select = document.getElementById('crop-select');
+  select.value = id;
+  syncTargetSearchDisplay(id);
+  render(id);
+  persistState();
+}
+
+function cropLabel(c){
+  return (c.tier != null ? `T${c.tier} ` : '') + cropDisplayName(c);
+}
+
+function looksLikeLangKey(name){
+  if(!name) return true;
+  if(name.startsWith('cropsnh_crops.') || name.startsWith('tile.') || name.startsWith('item.')) return true;
+  if(name.includes('.') && !name.includes(' ')) return true;
+  return false;
+}
+
+function humanizeLocalId(local){
+  if(!local) return '';
+  return local
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
+    .replace(/_/g, ' ')
+    .replace(/\b\w/g, ch => ch.toUpperCase());
+}
+
+function cropDisplayName(c){
+  if(!c) return '';
+  const name = c.name || '';
+  if(name && !looksLikeLangKey(name)) return name;
+  const id = c.id || '';
+  const local = id.includes(':') ? id.split(':').pop() : id;
+  if(local) return humanizeLocalId(local);
+  const unloc = c.unlocalisedName || '';
+  if(unloc.includes('.')) return humanizeLocalId(unloc.split('.').pop());
+  return name || id;
+}
+
+function filterTargetCrops(query){
+  const q = normalize(query);
+  const crops = sortedCrops(GRAPH);
+  if(!q) return crops.slice(0, 15);
+  return crops.filter(c => {
+    const label = cropLabel(c).toLowerCase();
+    return label.includes(q) || c.name.toLowerCase().includes(q)
+      || cropDisplayName(c).toLowerCase().includes(q);
+  }).slice(0, 15);
+}
+
+function hideTargetSearchResults(){
+  const list = document.getElementById('target-search-results');
+  list.hidden = true;
+  list.innerHTML = '';
+  targetSearchActive = -1;
+}
+
+function syncTargetSearchDisplay(id){
+  const input = document.getElementById('target-search');
+  const c = GRAPH?.crops[id];
+  input.value = c ? cropLabel(c) : '';
+}
+
+function renderTargetSearchResults(){
+  const input = document.getElementById('target-search');
+  const list = document.getElementById('target-search-results');
+  const matches = filterTargetCrops(input.value);
+  list.innerHTML = '';
+  targetSearchActive = -1;
+  if(!matches.length){
+    list.hidden = true;
+    return;
+  }
+  for(const c of matches){
+    const li = document.createElement('li');
+    li.textContent = cropLabel(c);
+    li.dataset.cropId = c.id;
+    li.addEventListener('mousedown', evt => {
+      evt.preventDefault();
+      pickTargetSearchCrop(c.id);
+    });
+    list.appendChild(li);
+  }
+  list.hidden = false;
+}
+
+function pickTargetSearchCrop(id){
+  setTargetId(id);
+  hideTargetSearchResults();
+  document.getElementById('target-search').blur();
+}
+
+function setupTargetSearch(){
+  const input = document.getElementById('target-search');
+  const list = document.getElementById('target-search-results');
+
+  input.addEventListener('focus', () => {
+    input.select();
+    renderTargetSearchResults();
+  });
+  input.addEventListener('input', () => renderTargetSearchResults());
+  input.addEventListener('blur', () => {
+    setTimeout(() => {
+      hideTargetSearchResults();
+      syncTargetSearchDisplay(getTargetId());
+    }, 120);
+  });
+  input.addEventListener('keydown', evt => {
+    const items = [...list.querySelectorAll('li')];
+    if(evt.key === 'ArrowDown'){
+      evt.preventDefault();
+      if(list.hidden) renderTargetSearchResults();
+      if(!items.length) return;
+      targetSearchActive = Math.min(targetSearchActive + 1, items.length - 1);
+      items.forEach((li, i) => li.classList.toggle('active', i === targetSearchActive));
+      items[targetSearchActive].scrollIntoView({ block: 'nearest' });
+    } else if(evt.key === 'ArrowUp'){
+      evt.preventDefault();
+      if(!items.length) return;
+      targetSearchActive = Math.max(targetSearchActive - 1, 0);
+      items.forEach((li, i) => li.classList.toggle('active', i === targetSearchActive));
+      items[targetSearchActive].scrollIntoView({ block: 'nearest' });
+    } else if(evt.key === 'Enter'){
+      evt.preventDefault();
+      if(targetSearchActive >= 0 && items[targetSearchActive]){
+        pickTargetSearchCrop(items[targetSearchActive].dataset.cropId);
+        return;
+      }
+      const exact = filterTargetCrops(input.value);
+      if(exact.length === 1) pickTargetSearchCrop(exact[0].id);
+      else if(exact.length) pickTargetSearchCrop(exact[0].id);
+    } else if(evt.key === 'Escape'){
+      hideTargetSearchResults();
+      syncTargetSearchDisplay(getTargetId());
+    }
+  });
+}
+
+function filterAvailableCrops(query, graph){
+  const q = normalize(query);
+  const available = sortedCrops(graph).filter(c => !HAVE_SET.has(c.id));
+  if(!q) return available.slice(0, 15);
+  return available.filter(c => {
+    const label = cropLabel(c).toLowerCase();
+    return label.includes(q) || c.name.toLowerCase().includes(q)
+      || cropDisplayName(c).toLowerCase().includes(q);
+  }).slice(0, 15);
+}
+
+function populateHaveAddSelect(graph){
+  const select = document.getElementById('have-add-select');
+  if(!select) return;
+  select.innerHTML = '<option value="">Pick from list...</option>';
+  for(const c of sortedCrops(graph)){
+    if(HAVE_SET.has(c.id)) continue;
+    const opt = document.createElement('option');
+    opt.value = c.id;
+    opt.textContent = cropLabel(c);
+    select.appendChild(opt);
+  }
+}
+
+function hideHaveSearchResults(){
+  const list = document.getElementById('have-search-results');
+  list.hidden = true;
+  list.innerHTML = '';
+  haveSearchActive = -1;
+}
+
+function renderHaveSearchResults(){
+  const input = document.getElementById('have-search');
+  const list = document.getElementById('have-search-results');
+  const matches = filterAvailableCrops(input.value, GRAPH);
+  list.innerHTML = '';
+  haveSearchActive = -1;
+  if(!matches.length){
+    list.hidden = true;
+    return;
+  }
+  for(const c of matches){
+    const li = document.createElement('li');
+    li.textContent = cropLabel(c);
+    li.dataset.cropId = c.id;
+    li.addEventListener('mousedown', evt => {
+      evt.preventDefault();
+      pickHaveSearchCrop(c.id);
+    });
+    list.appendChild(li);
+  }
+  list.hidden = false;
+}
+
+function pickHaveSearchCrop(id){
+  addHaveSeed(id);
+  const input = document.getElementById('have-search');
+  input.value = '';
+  hideHaveSearchResults();
+  input.focus();
+}
+
+function setupHaveAdd(){
+  populateHaveAddSelect(GRAPH);
+  setupHaveSearch();
+  document.getElementById('have-add-select').addEventListener('change', evt => {
+    const id = evt.target.value;
+    if(id) addHaveSeed(id);
+    evt.target.value = '';
+  });
+}
+
+function pickActiveHaveSearch(){
+  const list = document.getElementById('have-search-results');
+  const items = [...list.querySelectorAll('li')];
+  if(!items.length) return;
+  const idx = haveSearchActive >= 0 ? haveSearchActive : 0;
+  pickHaveSearchCrop(items[idx].dataset.cropId);
+}
+
+function setupHaveSearch(){
+  const input = document.getElementById('have-search');
+  const list = document.getElementById('have-search-results');
+
+  input.addEventListener('input', () => renderHaveSearchResults());
+  input.addEventListener('focus', () => {
+    if(input.value.trim()) renderHaveSearchResults();
+  });
+  input.addEventListener('blur', () => {
+    setTimeout(hideHaveSearchResults, 120);
+  });
+  input.addEventListener('keydown', evt => {
+    const items = [...list.querySelectorAll('li')];
+    if(evt.key === 'ArrowDown'){
+      evt.preventDefault();
+      if(list.hidden && input.value.trim()) renderHaveSearchResults();
+      if(!items.length) return;
+      haveSearchActive = Math.min(haveSearchActive + 1, items.length - 1);
+      items.forEach((li, i) => li.classList.toggle('active', i === haveSearchActive));
+      items[haveSearchActive].scrollIntoView({ block: 'nearest' });
+    } else if(evt.key === 'ArrowUp'){
+      evt.preventDefault();
+      if(!items.length) return;
+      haveSearchActive = Math.max(haveSearchActive - 1, 0);
+      items.forEach((li, i) => li.classList.toggle('active', i === haveSearchActive));
+      items[haveSearchActive].scrollIntoView({ block: 'nearest' });
+    } else if(evt.key === 'Enter'){
+      evt.preventDefault();
+      if(haveSearchActive >= 0 && items[haveSearchActive]){
+        pickHaveSearchCrop(items[haveSearchActive].dataset.cropId);
+        return;
+      }
+      const exact = filterAvailableCrops(input.value, GRAPH);
+      if(exact.length === 1){
+        pickHaveSearchCrop(exact[0].id);
+        return;
+      }
+      const q = normalize(input.value);
+      const named = sortedCrops(GRAPH).find(c =>
+        !HAVE_SET.has(c.id) && c.name.toLowerCase() === q
+      );
+      if(named) pickHaveSearchCrop(named.id);
+      else if(exact.length) pickHaveSearchCrop(exact[0].id);
+    } else if(evt.key === 'Escape'){
+      hideHaveSearchResults();
+    }
+  });
+}
+
+function renderHavePanel(){
+  const panel = document.getElementById('have-panel');
+  if(HAVE_SET.size === 0){
+    panel.innerHTML = '<span class="have-empty">No seeds yet.</span>';
+    return;
+  }
+  panel.innerHTML = '';
+  const ids = [...HAVE_SET].sort((a, b) => {
+    const ca = GRAPH.crops[a], cb = GRAPH.crops[b];
+    return (ca?.tier ?? 99) - (cb?.tier ?? 99) || (ca?.name || '').localeCompare(cb?.name || '');
+  });
+  for(const id of ids){
+    const c = GRAPH.crops[id];
+    if(!c) continue;
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'have-chip';
+    chip.title = `Remove ${cropDisplayName(c)}`;
+    chip.setAttribute('aria-label', `Remove ${cropDisplayName(c)} from your list`);
+    chip.dataset.cropId = id;
+    const label = document.createElement('span');
+    label.textContent = cropLabel(c);
+    const remove = document.createElement('span');
+    remove.className = 'chip-remove';
+    remove.setAttribute('aria-hidden', 'true');
+    remove.textContent = '\u00d7';
+    chip.appendChild(label);
+    chip.appendChild(remove);
+    chip.addEventListener('mouseenter', evt => showCropTooltip(id, evt.clientX, evt.clientY));
+    chip.addEventListener('mousemove', evt => positionCropTooltip(evt.clientX, evt.clientY));
+    chip.addEventListener('mouseleave', hideCropTooltip);
+    chip.addEventListener('click', () => removeHaveSeed(id));
+    panel.appendChild(chip);
+  }
+}
+
+function removeHaveSeed(id){
+  if(!HAVE_SET.has(id)) return;
+  hideStarterCaveat();
+  HAVE_SET.delete(id);
+  populateHaveAddSelect(GRAPH);
+  hideHaveSearchResults();
+  renderHavePanel();
+  render(getTargetId());
+  persistState();
+}
+
+function getHaveSet(){
+  return HAVE_SET;
+}
+
+function addHaveSeed(id){
+  if(!id || HAVE_SET.has(id)) return;
+  hideStarterCaveat();
+  HAVE_SET.add(id);
+  populateHaveAddSelect(GRAPH);
+  renderHavePanel();
+  render(getTargetId());
+  persistState();
+}
+
+function poolTargetOdds(memberCount){
+  const n = memberCount;
+  if(!n || n < 1) return { n: 0, fraction: '?', pct: '?' };
+  const pct = (100 / n).toFixed(1).replace(/\.0$/, '');
+  return { n, fraction: `1/${n}`, pct: `${pct}%` };
+}
+
+function poolOutcomesListHtml(memberNames, highlightName){
+  if(!memberNames || !memberNames.length) return '';
+  const odds = poolTargetOdds(memberNames.length);
+  const items = memberNames.map(name => {
+    const label = `<span class="odds-fraction">${escapeHtml(odds.fraction)}</span> (${escapeHtml(odds.pct)}) ${escapeHtml(name)}`;
+    const isTarget = highlightName && name === highlightName;
+    return isTarget ? `<li><strong>${label}</strong></li>` : `<li>${label}</li>`;
+  });
+  return `<ul class="odds-outcomes">${items.join('')}</ul>`;
+}
+
+function compareCropIds(a, b, graph){
+  const ca = graph.crops[a], cb = graph.crops[b];
+  const ta = ca?.tier ?? 99, tb = cb?.tier ?? 99;
+  return ta - tb || (ca?.name || a).localeCompare(cb?.name || b);
+}
+
+function computeStepsFromHave(graph, haveSet){
+  const steps = new Map();
+  for(const id of haveSet) steps.set(id, 0);
+  let changed = true;
+  while(changed){
+    changed = false;
+    for(const r of graph.deterministicRecipes){
+      if(!r.parents.every(p => steps.has(p))) continue;
+      const s = 1 + Math.max(...r.parents.map(p => steps.get(p)));
+      if(!steps.has(r.output) || s < steps.get(r.output)){
+        steps.set(r.output, s);
+        changed = true;
+      }
+    }
+    for(const pool of Object.values(graph.pools)){
+      const ready = pool.members.filter(m => steps.has(m));
+      if(ready.length < 2) continue;
+      const sorted = ready.map(m => steps.get(m)).sort((a, b) => a - b);
+      const s = sorted[1] + 1;
+      for(const m of pool.members){
+        if(!steps.has(m) || s < steps.get(m)){
+          steps.set(m, s);
+          changed = true;
+        }
+      }
+    }
+  }
+  return steps;
+}
+
+function pickTraceCrossers(pool, cropId, haveSet, steps, graph){
+  const available = pool.members.filter(m => m !== cropId && steps.has(m))
+    .sort((a, b) => steps.get(a) - steps.get(b) || compareCropIds(a, b, graph));
+  if(available.length < 2) return null;
+  const owned = available.filter(m => haveSet.has(m));
+  const unowned = available.filter(m => !haveSet.has(m));
+  const crossers = owned.slice();
+  crossers.push(...unowned.slice(0, Math.max(0, 2 - crossers.length)));
+  return crossers.length >= 2 ? crossers : null;
+}
+
+function findBestProducer(cropId, graph, steps){
+  const cost = steps.get(cropId);
+  if(cost === undefined) return null;
+
+  for(const r of graph.deterministicRecipes){
+    if(r.output !== cropId) continue;
+    if(!r.parents.every(p => steps.has(p))) continue;
+    if(1 + Math.max(...r.parents.map(p => steps.get(p))) === cost){
+      return { kind: 'recipe', recipe: r };
+    }
+  }
+  for(const poolId in graph.pools){
+    const pool = graph.pools[poolId];
+    if(!pool.members.includes(cropId)) continue;
+    const ready = pool.members.filter(m => steps.has(m));
+    if(ready.length < 2) continue;
+    const sorted = ready.map(m => steps.get(m)).sort((a, b) => a - b);
+    if(sorted[1] + 1 === cost){
+      return { kind: 'pool', poolId, pool };
+    }
+  }
+  return null;
+}
+
+function buildPathElements(rootId, graph, haveSet){
+  const nodes = new Map();
+  const edges = [];
+  const edgeKeys = new Set();
+  const poolOdds = [];
+  const tracing = new Set();
+  let pathHasMachineOnly = false;
+
+  function addCropNode(id, depth){
+    const c = graph.crops[id];
+    if(!c) return;
+    if(nodes.has(id)){
+      const cur = nodes.get(id).data.depth ?? 0;
+      if(depth > cur) nodes.get(id).data.depth = depth;
+      return;
+    }
+    const data = {
+      id, label: cropDisplayName(c), kind: 'crop', tier: c.tier, depth,
+      unresolved: !!c.unresolved
+    };
+    if(haveSet.has(id)) data.owned = true;
+    nodes.set(id, { data });
+  }
+
+  function addMidNode(id, data, depth){
+    if(nodes.has(id)){
+      const cur = nodes.get(id).data.depth ?? 0;
+      if(depth > cur) nodes.get(id).data.depth = depth;
+      return;
+    }
+    nodes.set(id, { data: Object.assign({ id, depth }, data) });
+  }
+
+  function addEdge(source, target, kind, extra){
+    const key = source + '->' + target + ':' + kind;
+    if(edgeKeys.has(key)) return;
+    edgeKeys.add(key);
+    edges.push({ data: Object.assign({ id: 'e' + edgeKeys.size, source, target, kind }, extra || {}) });
+  }
+
+  function traceCrop(cropId, depth){
+    addCropNode(cropId, depth);
+    if(haveSet.has(cropId)) return;
+    if(tracing.has(cropId)) return;
+    tracing.add(cropId);
+
+    const producer = findBestProducer(cropId, graph, steps);
+    if(!producer) return;
+
+    const midDepth = depth + 1;
+    const parentDepth = depth + 2;
+
+    if(producer.kind === 'recipe'){
+      const r = producer.recipe;
+      const machineOnly = recipeIsMachineOnly(r.conditions);
+      if(machineOnly) pathHasMachineOnly = true;
+      const recipeNodeId = 'recipe:' + r.id;
+      addMidNode(recipeNodeId, {
+        label: machineOnly ? 'Machine' : '',
+        kind: 'recipe',
+        conditions: r.conditions || [],
+        machineOnly,
+      }, midDepth);
+      addEdge(recipeNodeId, cropId, 'deterministic', {
+        oddsLabel: '1/1',
+        ...(machineOnly ? { machineEdge: true } : {}),
+      });
+      for(const p of r.parents){
+        addEdge(p, recipeNodeId, 'deterministic', machineOnly ? { machineEdge: true } : undefined);
+        traceCrop(p, parentDepth);
+      }
+      return;
+    }
+
+    const pool = producer.pool;
+    const poolNodeId = 'pool:' + producer.poolId;
+    const crossers = pickTraceCrossers(pool, cropId, haveSet, steps, graph);
+    if(!crossers) return;
+
+    const odds = poolTargetOdds(pool.members.length);
+    const crosserNames = crossers.map(m => cropDisplayName(graph.crops[m]) || m);
+
+    addMidNode(poolNodeId, {
+      label: pool.name, kind: 'pool',
+      members: pool.members.map(m => cropDisplayName(graph.crops[m]) || m),
+      memberCount: pool.members.length,
+      crosserNames,
+      targetName: cropDisplayName(graph.crops[cropId]) || cropId,
+      oddsFraction: odds.fraction,
+      oddsPct: odds.pct,
+    }, midDepth);
+    addEdge(poolNodeId, cropId, 'pool', { oddsLabel: odds.fraction, isOutcome: true });
+
+    if(cropId === rootId){
+      poolOdds.push({
+        poolName: pool.name,
+        targetName: cropDisplayName(graph.crops[rootId]) || rootId,
+        crosserNames,
+        outcomeNames: pool.members.map(m => cropDisplayName(graph.crops[m]) || m),
+        ...odds,
+      });
+    }
+
+    for(const m of crossers){
+      addEdge(m, poolNodeId, 'pool');
+      traceCrop(m, parentDepth);
+    }
+  }
+
+  addCropNode(rootId, 0);
+
+  if(haveSet.size === 0){
+    return { elements: [...nodes.values()], stepCount: 0, reason: 'empty', poolOdds: [], maxDepth: 0, pathHasMachineOnly: false };
+  }
+  if(haveSet.has(rootId)){
+    return { elements: [...nodes.values()], stepCount: 0, reason: 'owned', poolOdds: [], maxDepth: 0, pathHasMachineOnly: false };
+  }
+
+  const steps = computeStepsFromHave(graph, haveSet);
+  if(!steps.has(rootId)){
+    return { elements: [...nodes.values()], stepCount: 0, reason: 'none', poolOdds: [], maxDepth: 0, pathHasMachineOnly: false };
+  }
+
+  traceCrop(rootId, 0);
+
+  const midCount = [...nodes.values()].filter(n =>
+    n.data.kind === 'recipe' || n.data.kind === 'pool'
+  ).length;
+
+  return {
+    elements: [...nodes.values(), ...edges],
+    stepCount: midCount,
+    reason: midCount === 0 ? 'none' : 'ok',
+    poolOdds,
+    maxDepth: Math.max(0, ...[...nodes.values()].map(n => n.data.depth ?? 0)),
+    pathHasMachineOnly,
+  };
+}
+
+function updateOddsSummary(poolOdds, rootId){
+  const el = document.getElementById('odds-summary');
+  const targetName = cropDisplayName(GRAPH.crops[rootId]) || rootId;
+  if(!poolOdds.length){
+    el.innerHTML = '<span class="empty">Last step is not a pool cross.</span>';
+    return;
+  }
+  el.innerHTML = poolOdds.map(row => `
+    <div class="odds-row">
+      <div><strong>${escapeHtml(row.poolName)}</strong> (last step to ${escapeHtml(targetName)})</div>
+      <div class="odds-detail">Cross any 2 of: ${escapeHtml(row.crosserNames.join(', '))}</div>
+      <div class="odds-detail" style="margin-top:6px">Outcomes:</div>
+      ${poolOutcomesListHtml(row.outcomeNames, targetName)}
+    </div>`).join('');
+}
+
+function updateRouteHint(rootId, haveSet, stepCount, reason, maxDepth, pathHasMachineOnly){
+  const hint = document.getElementById('route-hint');
+  hint.classList.remove('warn');
+  const targetName = cropDisplayName(GRAPH.crops[rootId]) || rootId;
+  if(haveSet.size === 0){
+    hint.textContent = 'Add seeds to draw a path.';
+    return;
+  }
+  if(reason === 'owned'){
+    hint.textContent = `You already have ${targetName}.`;
+    return;
+  }
+  if(reason === 'none'){
+    hint.textContent = `Can't breed ${targetName} from this list. Different target or more seeds.`;
+    return;
+  }
+  let msg = `${stepCount} cross${stepCount === 1 ? '' : 'es'} to ${targetName}.`;
+  if(pathHasMachineOnly){
+    hint.classList.add('warn');
+    msg += ' Path uses a breeding machine.';
+  }
+  hint.textContent = msg;
+}
+
+function showInfo(data){
+  const info = document.getElementById('info');
+  if(data.kind === 'recipe'){
+    const machine = !!data.machineOnly;
+    const title = machine ? 'Breeding machine' : 'Recipe';
+    const intro = machine
+      ? 'Breeding machine. Parents below.'
+      : 'Crop sticks. All parents required.';
+    const conds = (data.conditions && data.conditions.length)
+      ? `<ul>${data.conditions.map(c => `<li>${escapeHtml(formatCondition(c))}</li>`).join('')}</ul>`
+      : '<p><code>No extra conditions</code></p>';
+    info.innerHTML = `<h3>${title}</h3><p>${intro}</p>${conds}`;
+  } else if(data.kind === 'pool'){
+    const members = data.members || [];
+    info.innerHTML = `<h3>${escapeHtml(data.label)}</h3>
+      <p>Cross any two pool members:</p>
+      ${poolOutcomesListHtml(members, data.targetName)}
+      <p class="odds-detail">Using: ${escapeHtml((data.crosserNames || []).join(', ') || 'none')}</p>`;
+  } else {
+    info.innerHTML = '<div class="empty">Click a recipe or pool node.</div>';
+  }
+}
+function escapeHtml(s){
+  return (s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function cropName(id){
+  return cropDisplayName(GRAPH?.crops[id]) || id;
+}
+
+function cropTooltipHtml(cropId){
+  const c = GRAPH?.crops[cropId];
+  if(!c) return '';
+  const recipes = RECIPES_BY_OUTPUT?.get(cropId) || [];
+  const pools = POOLS_BY_MEMBER?.get(cropId) || [];
+
+  let html = `<div class="tip-title">${escapeHtml(cropLabel(c))}</div>`;
+  html += '<div class="tip-section"><strong>Recipes</strong>';
+  if(!recipes.length){
+    html += '<p class="tip-empty">No recipe.</p>';
+  } else {
+    html += '<ul>' + recipes.map(r => {
+      const parents = r.parents.map(p => cropName(p)).join(' + ');
+      return `<li>${escapeHtml(parents)}</li>`;
+    }).join('') + '</ul>';
+  }
+  html += '</div>';
+  html += '<div class="tip-section"><strong>Pools</strong>';
+  if(!pools.length){
+    html += '<p class="tip-empty">Not in a pool.</p>';
+  } else {
+    html += '<ul>' + pools.map(p => {
+      const odds = poolTargetOdds(p.members.length);
+      return `<li>${escapeHtml(p.name)}: ${escapeHtml(odds.fraction)} per crop</li>`;
+    }).join('') + '</ul>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function positionCropTooltip(x, y){
+  const tip = document.getElementById('crop-tooltip');
+  const pad = 14;
+  tip.style.left = '-9999px';
+  tip.style.top = '0';
+  const rect = tip.getBoundingClientRect();
+  let left = x + pad;
+  let top = y + pad;
+  if(left + rect.width > window.innerWidth - 8) left = x - rect.width - pad;
+  if(top + rect.height > window.innerHeight - 8) top = y - rect.height - pad;
+  if(left < 8) left = 8;
+  if(top < 8) top = 8;
+  tip.style.left = left + 'px';
+  tip.style.top = top + 'px';
+}
+
+function showCropTooltip(cropId, x, y){
+  const tip = document.getElementById('crop-tooltip');
+  tip.innerHTML = cropTooltipHtml(cropId);
+  tip.hidden = false;
+  positionCropTooltip(x, y);
+}
+
+function hideCropTooltip(){
+  document.getElementById('crop-tooltip').hidden = true;
+}
+
+function themeVar(name){
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+}
+
+// target at bottom, parents above
+function layoutBreedingGraph(cy, rootId){
+  const w = cy.width() || cy.container().offsetWidth || 800;
+  const h = cy.height() || cy.container().offsetHeight || 500;
+  const padX = 48;
+  const padY = 44;
+
+  const byDepth = new Map();
+  cy.nodes().forEach(n => {
+    const d = n.data('depth') ?? 0;
+    if(!byDepth.has(d)) byDepth.set(d, []);
+    byDepth.get(d).push(n);
+  });
+
+  const maxDepth = Math.max(0, ...byDepth.keys());
+  const rowGap = maxDepth > 0 ? (h - padY * 2) / maxDepth : 0;
+
+  for(const [depth, rowNodes] of byDepth){
+    const y = h - padY - depth * rowGap;
+    const sorted = rowNodes.sort((a, b) =>
+      (a.data('label') || '').localeCompare(b.data('label') || '')
+    );
+    const n = sorted.length;
+    const usable = Math.max(w - padX * 2, 120);
+    sorted.forEach((node, i) => {
+      const x = n === 1 ? w / 2 : padX + usable * i / (n - 1);
+      node.position({ x, y });
+    });
+  }
+
+  cy.fit(undefined, 36);
+}
+
+function mountCy(rootId, elements){
+  if(cy) cy.destroy();
+
+  const C = {
+    leafDim: themeVar('--leaf-dim'),
+    leafBright: themeVar('--leaf-bright'),
+    accent: themeVar('--accent'),
+    accentDim: themeVar('--accent-dim'),
+    targetInk: themeVar('--target-ink'),
+    pool: themeVar('--pool'),
+    poolBright: themeVar('--pool-bright'),
+    stone: themeVar('--stone'),
+    edgeDet: themeVar('--edge-det'),
+    ink: themeVar('--ink'),
+    soil: themeVar('--soil'),
+    danger: themeVar('--danger'),
+    machine: themeVar('--machine'),
+    machineBright: themeVar('--machine-bright'),
+    machineInk: themeVar('--machine-ink'),
+  };
+
+  cy = cytoscape({
+    container: document.getElementById('cy'),
+    elements,
+    style: [
+      { selector: 'node[kind="crop"]', style: {
+        'background-color': C.leafDim, 'label': 'data(label)', 'color': C.ink,
+        'text-valign': 'center', 'text-halign': 'center', 'shape': 'round-rectangle',
+        'width': 'label', 'height': 30, 'padding': '10px',
+        'font-family': 'system-ui, Segoe UI, sans-serif', 'font-size': 12, 'border-width': 0
+      }},
+      { selector: 'node[kind="crop"][?owned]', style: {
+        'border-width': 2, 'border-color': C.leafBright, 'border-style': 'solid'
+      }},
+      { selector: 'node[kind="crop"][?unresolved]', style: {
+        'border-width': 2, 'border-color': C.danger, 'border-style': 'dashed'
+      }},
+      { selector: 'node.root', style: {
+        'background-color': C.accent, 'color': C.targetInk, 'font-weight': 'bold',
+        'border-width': 2, 'border-color': C.accentDim
+      }},
+      { selector: 'node[kind="recipe"]', style: {
+        'shape': 'diamond', 'background-color': C.stone, 'label': 'data(label)',
+        'width': 22, 'height': 22, 'font-size': 8, 'color': C.ink,
+        'text-valign': 'center', 'text-halign': 'center',
+      }},
+      { selector: 'node[kind="recipe"][?machineOnly]', style: {
+        'background-color': C.machine, 'color': C.machineInk,
+        'border-width': 2, 'border-color': C.danger, 'border-style': 'dashed',
+        'width': 38, 'height': 38, 'font-size': 7, 'font-weight': 'bold',
+      }},
+      { selector: 'edge[kind="deterministic"][?machineEdge]', style: {
+        'line-color': C.machineBright, 'target-arrow-color': C.machineBright,
+        'line-style': 'dashed',
+      }},
+      { selector: 'node[kind="pool"]', style: {
+        'shape': 'ellipse', 'background-color': C.pool, 'label': 'data(label)',
+        'color': C.ink, 'font-size': 9, 'text-wrap': 'wrap', 'text-max-width': '70px',
+        'text-valign': 'center', 'text-halign': 'center', 'width': 88, 'height': 52
+      }},
+      { selector: 'edge[kind="deterministic"]', style: {
+        'line-color': C.edgeDet, 'target-arrow-color': C.edgeDet,
+        'target-arrow-shape': 'triangle', 'curve-style': 'taxi',
+        'taxi-direction': 'vertical', 'taxi-turn': 28, 'width': 2,
+        'font-size': 10, 'color': C.ink, 'text-background-color': C.soil,
+        'text-background-opacity': 0.85, 'text-background-padding': '2px',
+        'text-margin-y': -8
+      }},
+      { selector: 'edge[kind="deterministic"][?oddsLabel]', style: {
+        'label': 'data(oddsLabel)'
+      }},
+      { selector: 'edge[kind="pool"]', style: {
+        'line-color': C.pool, 'target-arrow-color': C.pool,
+        'target-arrow-shape': 'triangle', 'line-style': 'dashed',
+        'curve-style': 'taxi', 'taxi-direction': 'vertical', 'taxi-turn': 28,
+        'width': 2,
+        'font-size': 10, 'color': C.ink, 'text-background-color': C.soil,
+        'text-background-opacity': 0.85, 'text-background-padding': '2px',
+        'text-margin-y': -8
+      }},
+      { selector: 'edge[kind="pool"][?oddsLabel]', style: {
+        'label': 'data(oddsLabel)'
+      }},
+    ],
+  });
+
+  cy.getElementById(rootId).addClass('root');
+  layoutBreedingGraph(cy, rootId);
+
+  cy.on('mouseover', 'node[kind="crop"]', evt => {
+    const id = evt.target.id();
+    const pos = evt.renderedPosition || evt.target.renderedPosition();
+    const box = cy.container().getBoundingClientRect();
+    showCropTooltip(id, box.left + pos.x, box.top + pos.y);
+  });
+  cy.on('mousemove', 'node[kind="crop"]', evt => {
+    const pos = evt.renderedPosition || evt.target.renderedPosition();
+    const box = cy.container().getBoundingClientRect();
+    positionCropTooltip(box.left + pos.x, box.top + pos.y);
+  });
+  cy.on('mouseout', 'node[kind="crop"]', hideCropTooltip);
+
+  cy.on('tap', 'node[kind="crop"]', evt => {
+    const id = evt.target.id();
+    if(evt.originalEvent.shiftKey){
+      addHaveSeed(id);
+      return;
+    }
+    setTargetId(id);
+  });
+  cy.on('tap', 'node[kind="recipe"], node[kind="pool"]', evt => showInfo(evt.target.data()));
+
+  document.getElementById('info').innerHTML =
+    '<div class="empty">Click a recipe or pool node.</div>';
+}
+
+let renderFrame = 0;
+function render(rootId){
+  hideCropTooltip();
+  const haveSet = getHaveSet();
+  const { elements, stepCount, reason, poolOdds, maxDepth, pathHasMachineOnly } = buildPathElements(rootId, GRAPH, haveSet);
+  updateRouteHint(rootId, haveSet, stepCount, reason, maxDepth, pathHasMachineOnly);
+  updateOddsSummary(poolOdds, rootId);
+
+  cancelAnimationFrame(renderFrame);
+  renderFrame = requestAnimationFrame(() => mountCy(rootId, elements));
+}
+
+function updateDataVersion(meta, fromFallback){
+  const el = document.getElementById('data-version');
+  if(!meta?.dataVersion){
+    el.textContent = fromFallback ? 'Sample data (no version pin).' : '';
+    return;
+  }
+  const built = meta.generatedAt ? `, built ${meta.generatedAt}` : '';
+  el.textContent = `Data version: ${meta.dataVersion}${built}.`;
+}
+
+function init(graph, fromFallback){
+  GRAPH = graph;
+  HAS_PARENTS = buildHasParentsSet(graph);
+  const refs = buildCropReferenceIndexes(graph);
+  RECIPES_BY_OUTPUT = refs.recipesByOutput;
+  POOLS_BY_MEMBER = refs.poolsByMember;
+  HAVE_SET = new Set();
+
+  const saved = loadPersistedState(graph);
+  if(saved.fromPreset){
+    applyCommonStarters();
+    showStarterCaveat();
+  } else {
+    saved.have.forEach(id => HAVE_SET.add(id));
+  }
+
+  populateSelect(graph);
+  setupHaveAdd();
+  setupTargetSearch();
+  renderHavePanel();
+
+  const status = document.getElementById('data-status');
+  updateDataVersion(graph.meta, fromFallback);
+  if(fromFallback){
+    status.textContent = 'Sample data (no graph.json).';
+    status.classList.add('warn');
+  } else {
+    status.textContent = `Loaded ${Object.keys(graph.crops).length} crops.`;
+    status.classList.remove('warn');
+  }
+
+  let targetId = saved.target;
+  if(!targetId || !graph.crops[targetId] || !isPickableCrop(graph.crops[targetId])){
+    targetId = pickDemoTarget(graph, HAVE_SET);
+  }
+
+  const select = document.getElementById('crop-select');
+  select.value = targetId;
+  syncTargetSearchDisplay(targetId);
+  render(targetId);
+  persistState();
+
+  document.getElementById('clear-have-btn').addEventListener('click', clearInventory);
+  document.getElementById('reset-btn').addEventListener('click', () => {
+    if(cy) layoutBreedingGraph(cy, getTargetId());
+  });
+
+  if(SITE_REPO){
+    const wrap = document.getElementById('report-link-wrap');
+    wrap.innerHTML = ' &middot; <a href="' + escapeHtml(SITE_REPO.replace(/\/$/, '')) + '/issues" target="_blank" rel="noopener">Wrong recipe?</a>';
+  }
+}
+
+fetch('graph.json')
+  .then(r => { if(!r.ok) throw new Error('no graph.json'); return r.json(); })
+  .then(graph => init(graph, false))
+  .catch(() => init(FALLBACK_GRAPH, true));
+</script>
+</body>
+</html>

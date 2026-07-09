@@ -1,0 +1,5000 @@
+{
+  "meta": {
+    "dataVersion": "GTNH 2.9 / CropsNH (NEI dump 2026-06)",
+    "generatedAt": "2026-07-09"
+  },
+  "crops": {
+    "cropsnh:allium": {
+      "id": "cropsnh:allium",
+      "name": "Allium",
+      "unlocalisedName": "tile.flower2.allium.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Magenta Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:aluminiumOreBerry": {
+      "id": "cropsnh:aluminiumOreBerry",
+      "name": "Aluminium Oreberry",
+      "unlocalisedName": "cropsnh_crops.aluminiumOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of aluminium under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "6 x Aluminum Oreberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:andesiteLily": {
+      "id": "cropsnh:andesiteLily",
+      "name": "Andesite Lily",
+      "unlocalisedName": "cropsnh_crops.andesiteLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of andesite under it to grow",
+      "dropTable": "1 x Andesite @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:arditeOreBerry": {
+      "id": "cropsnh:arditeOreBerry",
+      "name": "Ardite Oreberry",
+      "unlocalisedName": "cropsnh_crops.arditeOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of ardite under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "1 x Ardite Nugget @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:argentia": {
+      "id": "cropsnh:argentia",
+      "name": "Argentia",
+      "unlocalisedName": "cropsnh_crops.argentia",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "1400",
+      "growthRequirements": "Needs a block of silver under it to grow",
+      "dropTable": "1 x Argentia Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:auronia": {
+      "id": "cropsnh:auronia",
+      "name": "Auronia",
+      "unlocalisedName": "cropsnh_crops.auronia",
+      "soilType": "stone",
+      "tier": 8,
+      "growthDuration": "3700",
+      "growthRequirements": "Needs a block of gold under it to grow",
+      "dropTable": "1 x Auronia Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:azureBluet": {
+      "id": "cropsnh:azureBluet",
+      "name": "Azure Bluet",
+      "unlocalisedName": "tile.flower2.houstonia.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Light Gray Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:bamboo": {
+      "id": "cropsnh:bamboo",
+      "name": "Bamboo Chutes",
+      "unlocalisedName": "cropsnh_crops.bamboo",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "250",
+      "growthRequirements": "",
+      "dropTable": "2 x Bamboo @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:barley": {
+      "id": "cropsnh:barley",
+      "name": "Barley",
+      "unlocalisedName": "cropsnh_crops.barley",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "675",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Barley @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:basaltLily": {
+      "id": "cropsnh:basaltLily",
+      "name": "Basalt Lily",
+      "unlocalisedName": "cropsnh_crops.basaltLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of basalt under it to grow",
+      "dropTable": "9 x Basalt Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:bauxia": {
+      "id": "cropsnh:bauxia",
+      "name": "Bauxia",
+      "unlocalisedName": "cropsnh_crops.bauxia",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a block of aluminium or bauxite under it to grow",
+      "dropTable": "1 x Bauxia Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:belladonna": {
+      "id": "cropsnh:belladonna",
+      "name": "Belladonna",
+      "unlocalisedName": "tile.witchery:belladonna.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Belladonna Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blackGraniteLily": {
+      "id": "cropsnh:blackGraniteLily",
+      "name": "Black Granite Lily",
+      "unlocalisedName": "cropsnh_crops.blackGraniteLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of black granite under it to grow",
+      "dropTable": "9 x Black Granite Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blackberry": {
+      "id": "cropsnh:blackberry",
+      "name": "Blackberry",
+      "unlocalisedName": "cropsnh_crops.blackberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "3 x Blackberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blazereed": {
+      "id": "cropsnh:blazereed",
+      "name": "Blazereed",
+      "unlocalisedName": "cropsnh_crops.blazereed",
+      "soilType": "netherrack",
+      "tier": 6,
+      "growthDuration": "3600",
+      "growthRequirements": "",
+      "dropTable": "1 x Blaze Rod @ 25.0% | 1 x Blaze Powder @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:blightberry": {
+      "id": "cropsnh:blightberry",
+      "name": "Blightberry",
+      "unlocalisedName": "cropsnh_crops.blightberry",
+      "soilType": "netherrack",
+      "tier": 4,
+      "growthDuration": "300",
+      "growthRequirements": "",
+      "dropTable": "2 x Blightberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blueGlowshroom": {
+      "id": "cropsnh:blueGlowshroom",
+      "name": "Blue Glowshroom",
+      "unlocalisedName": "cropsnh_crops.blueGlowshroom",
+      "soilType": "stone+dirt+mycelium+netherrack",
+      "tier": 3,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Blue Glowshroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blueOrchid": {
+      "id": "cropsnh:blueOrchid",
+      "name": "Blue Orchid",
+      "unlocalisedName": "tile.flower2.blueOrchid.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Light Blue Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:blueberry": {
+      "id": "cropsnh:blueberry",
+      "name": "Blueberry",
+      "unlocalisedName": "cropsnh_crops.blueberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "3 x Blueberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:bobsYerUncleRanks": {
+      "id": "cropsnh:bobsYerUncleRanks",
+      "name": "Bobs-Yer-Uncle-Ranks",
+      "unlocalisedName": "cropsnh_crops.bobsYerUncleRanks",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "3000",
+      "growthRequirements": "Needs a block of emerald under it to grow",
+      "dropTable": "1 x Emerald @ 25.0% | 1 x Bobs-Yer-Uncle-Berry @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiAcacia": {
+      "id": "cropsnh:bonsaiAcacia",
+      "name": "Acacia Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiAcacia",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Acacia Sapling @ 30.0% | 10 x Acacia Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiBirch": {
+      "id": "cropsnh:bonsaiBirch",
+      "name": "Birch Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiBirch",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Birch Sapling @ 30.0% | 10 x Birch Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiDarkOak": {
+      "id": "cropsnh:bonsaiDarkOak",
+      "name": "Dark Oak Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiDarkOak",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Dark Oak Sapling @ 30.0% | 10 x Dark Oak Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiJungle": {
+      "id": "cropsnh:bonsaiJungle",
+      "name": "Jungle Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiJungle",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Jungle Sapling @ 30.0% | 10 x Jungle Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiOak": {
+      "id": "cropsnh:bonsaiOak",
+      "name": "Oak Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiOak",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "2 x Apple @ 5.0% | 1 x Oak Sapling @ 30.0% | 10 x Oak Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiRubber": {
+      "id": "cropsnh:bonsaiRubber",
+      "name": "Rubber Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiRubber",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "2 x Sticky Resin @ 5.0% | 1 x Rubber Tree Sapling @ 30.0% | 10 x Rubber Wood @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiSlimy": {
+      "id": "cropsnh:bonsaiSlimy",
+      "name": "Slimy Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiSlimy",
+      "soilType": "dirt+slimy",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Slimy Sapling @ 30.0% | 4 x Congealed Green Slime @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bonsaiSpruce": {
+      "id": "cropsnh:bonsaiSpruce",
+      "name": "Spruce Bonsai",
+      "unlocalisedName": "cropsnh_crops.bonsaiSpruce",
+      "soilType": "dirt",
+      "tier": 1,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Spruce Sapling @ 30.0% | 10 x Spruce Log @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:bopBerry": {
+      "id": "cropsnh:bopBerry",
+      "name": "Berry",
+      "unlocalisedName": "cropsnh_crops.bopBerry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "3 x Berry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:brownMushroom": {
+      "id": "cropsnh:brownMushroom",
+      "name": "Brown Mushroom",
+      "unlocalisedName": "cropsnh_crops.brownMushroom",
+      "soilType": "stone+dirt+mycelium",
+      "tier": 1,
+      "growthDuration": "400",
+      "growthRequirements": "Needs a light Level of 9 or lower",
+      "dropTable": "1 x Mushroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cactus": {
+      "id": "cropsnh:cactus",
+      "name": "Cactus",
+      "unlocalisedName": "tile.cactus.name",
+      "soilType": "sand",
+      "tier": 3,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Cactus @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:canola": {
+      "id": "cropsnh:canola",
+      "name": "Canola",
+      "unlocalisedName": "cropsnh_crops.canola",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Canola Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:carrot": {
+      "id": "cropsnh:carrot",
+      "name": "Carrot",
+      "unlocalisedName": "item.carrots.name",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Carrot @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cassitine": {
+      "id": "cropsnh:cassitine",
+      "name": "Cassitine",
+      "unlocalisedName": "cropsnh_crops.cassitine",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a block of tin under it to grow",
+      "dropTable": "1 x Tiny Pile of Tin Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:chilly": {
+      "id": "cropsnh:chilly",
+      "name": "Chilly",
+      "unlocalisedName": "cropsnh_crops.chilly",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Chili Pepper @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cinderpearl": {
+      "id": "cropsnh:cinderpearl",
+      "name": "Cinderpearl",
+      "unlocalisedName": "cropsnh_crops.cinderpearl",
+      "soilType": "dirt",
+      "tier": 5,
+      "growthDuration": "4000",
+      "growthRequirements": "Needs a block of blaze under it to grow",
+      "dropTable": "1 x Cinderpearl @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:clayLily": {
+      "id": "cropsnh:clayLily",
+      "name": "Clay Lily",
+      "unlocalisedName": "cropsnh_crops.clayLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "850",
+      "growthRequirements": "Needs a block of clay or hardened clay under it to grow",
+      "dropTable": "1 x Clay @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cobaltOreBerry": {
+      "id": "cropsnh:cobaltOreBerry",
+      "name": "Cobalt Oreberry",
+      "unlocalisedName": "cropsnh_crops.cobaltOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of cobalt under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "1 x Cobalt Nugget @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cocoa": {
+      "id": "cropsnh:cocoa",
+      "name": "Cocoa",
+      "unlocalisedName": "tile.cocoa.name",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "1700",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Cocoa Beans @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:coffee": {
+      "id": "cropsnh:coffee",
+      "name": "Coffee",
+      "unlocalisedName": "cropsnh_crops.coffee",
+      "soilType": "farmland",
+      "tier": 7,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Coffee @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:copperOreBerry": {
+      "id": "cropsnh:copperOreBerry",
+      "name": "Copper Oreberry",
+      "unlocalisedName": "cropsnh_crops.copperOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of copper under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "6 x Copper Oreberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:coppon": {
+      "id": "cropsnh:coppon",
+      "name": "Coppon",
+      "unlocalisedName": "cropsnh_crops.coppon",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a block of copper under it to grow",
+      "dropTable": "1 x Coppon Fiber @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:corium": {
+      "id": "cropsnh:corium",
+      "name": "Corium",
+      "unlocalisedName": "cropsnh_crops.corium",
+      "soilType": "farmland",
+      "tier": 6,
+      "growthDuration": "800",
+      "growthRequirements": "",
+      "dropTable": "1 x Leather @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:corpseplant": {
+      "id": "cropsnh:corpseplant",
+      "name": "Corpseplant",
+      "unlocalisedName": "cropsnh_crops.corpseplant",
+      "soilType": "graveyard",
+      "tier": 5,
+      "growthDuration": "800",
+      "growthRequirements": "",
+      "dropTable": "1 x Bone @ 12.50% | 1 x Rotten Flesh @ 25.0% | 1 x Bone Meal @ 62.50%",
+      "unresolved": false
+    },
+    "cropsnh:cotton": {
+      "id": "cropsnh:cotton",
+      "name": "Cotton",
+      "unlocalisedName": "cropsnh_crops.cotton",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "900",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Cotton @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:creeperweed": {
+      "id": "cropsnh:creeperweed",
+      "name": "Creeperweed",
+      "unlocalisedName": "cropsnh_crops.creeperweed",
+      "soilType": "farmland",
+      "tier": 7,
+      "growthDuration": "1000",
+      "growthRequirements": "",
+      "dropTable": "1 x Gunpowder @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:cucumber": {
+      "id": "cropsnh:cucumber",
+      "name": "Cucumber",
+      "unlocalisedName": "cropsnh_crops.cucumber",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Cucumber @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:dandelion": {
+      "id": "cropsnh:dandelion",
+      "name": "Dandelion",
+      "unlocalisedName": "tile.flower1.dandelion.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Dandelion Yellow @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:dayflower": {
+      "id": "cropsnh:dayflower",
+      "name": "Dayflower",
+      "unlocalisedName": "cropsnh_crops.dayflower",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Cyan Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:deepslateLily": {
+      "id": "cropsnh:deepslateLily",
+      "name": "Deepslate Lily",
+      "unlocalisedName": "cropsnh_crops.deepslateLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of deepslate under it to grow",
+      "dropTable": "9 x Deepslate Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:diareed": {
+      "id": "cropsnh:diareed",
+      "name": "Diareed",
+      "unlocalisedName": "cropsnh_crops.diareed",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Needs a block of diamond under it to grow",
+      "dropTable": "1 x Diamond Dust @ 25.0% | 1 x Diamond @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:dioriteLily": {
+      "id": "cropsnh:dioriteLily",
+      "name": "Diorite Lily",
+      "unlocalisedName": "cropsnh_crops.dioriteLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of diorite under it to grow",
+      "dropTable": "1 x Diorite @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:duskberry": {
+      "id": "cropsnh:duskberry",
+      "name": "Duskberry",
+      "unlocalisedName": "cropsnh_crops.duskberry",
+      "soilType": "netherrack",
+      "tier": 4,
+      "growthDuration": "300",
+      "growthRequirements": "",
+      "dropTable": "2 x Duskberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:eggPlant": {
+      "id": "cropsnh:eggPlant",
+      "name": "Egg Plant",
+      "unlocalisedName": "cropsnh_crops.eggPlant",
+      "soilType": "farmland",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Raw Chicken @ 10.0% | 1 x Feather @ 30.0% | 1 x Egg @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:emberMoss": {
+      "id": "cropsnh:emberMoss",
+      "name": "Ember Moss",
+      "unlocalisedName": "tile.witchery:embermoss.name",
+      "soilType": "farmland",
+      "tier": 7,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Ember Moss @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:endStoneLily": {
+      "id": "cropsnh:endStoneLily",
+      "name": "End Stone Lily",
+      "unlocalisedName": "cropsnh_crops.endStoneLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "850",
+      "growthRequirements": "Needs a block of end stone under it to grow",
+      "dropTable": "2 x Endstone Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:enderbloom": {
+      "id": "cropsnh:enderbloom",
+      "name": "Enderbloom",
+      "unlocalisedName": "cropsnh_crops.enderbloom",
+      "soilType": "farmland",
+      "tier": 10,
+      "growthDuration": "3000",
+      "growthRequirements": "Needs a block of end stone under it to grow",
+      "dropTable": "1 x Eye of Ender @ 12.50% | 1 x Ender Pearl @ 25.0% | 1 x Enderpearl Dust @ 62.50%",
+      "unresolved": false
+    },
+    "cropsnh:essenceOreBerry": {
+      "id": "cropsnh:essenceOreBerry",
+      "name": "Essence Berry",
+      "unlocalisedName": "cropsnh_crops.essenceOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a skull under it to grow",
+      "dropTable": "6 x Concentrated Essence Berry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:evilOre": {
+      "id": "cropsnh:evilOre",
+      "name": "Evil Ore",
+      "unlocalisedName": "cropsnh_crops.evilOre",
+      "soilType": "netherrack",
+      "tier": 8,
+      "growthDuration": "1600",
+      "growthRequirements": "",
+      "dropTable": "1 x Nether Quartz @ 16.67% | 1 x Certus Quartz Dust @ 16.67% | 1 x Nether Quartz Dust @ 66.66%",
+      "unresolved": false
+    },
+    "cropsnh:eyebulb": {
+      "id": "cropsnh:eyebulb",
+      "name": "Eyebulb",
+      "unlocalisedName": "cropsnh_crops.eyebulb",
+      "soilType": "netherrack",
+      "tier": 1,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Eyebulb @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:ferrofern": {
+      "id": "cropsnh:ferrofern",
+      "name": "Ferrofern",
+      "unlocalisedName": "cropsnh_crops.ferrofern",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a block of iron under it to grow",
+      "dropTable": "1 x Ferrofern Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:fertilia": {
+      "id": "cropsnh:fertilia",
+      "name": "Fertilia",
+      "unlocalisedName": "cropsnh_crops.fertilia",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "1800",
+      "growthRequirements": "",
+      "dropTable": "1 x Apatite Dust @ 12.50% | 1 x Fertilizer @ 12.50% | 1 x Phosphate Dust @ 12.50% | 1 x Calcite Dust @ 62.50%",
+      "unresolved": false
+    },
+    "cropsnh:flax": {
+      "id": "cropsnh:flax",
+      "name": "Flax",
+      "unlocalisedName": "cropsnh_crops.flax",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x String @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:floweringVine": {
+      "id": "cropsnh:floweringVine",
+      "name": "Flowering Vine",
+      "unlocalisedName": "cropsnh_crops.floweringVine",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "675",
+      "growthRequirements": "",
+      "dropTable": "2 x Flowering Vines @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:gaiaWart": {
+      "id": "cropsnh:gaiaWart",
+      "name": "Gaia Wart",
+      "unlocalisedName": "item.cropsnh:gaiaWart.name",
+      "soilType": "soulsand",
+      "tier": 5,
+      "growthDuration": "1000",
+      "growthRequirements": "Needs a block of snow under it to grow",
+      "dropTable": "1 x Gaia Wart @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:galvania": {
+      "id": "cropsnh:galvania",
+      "name": "Galvania",
+      "unlocalisedName": "cropsnh_crops.galvania",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a block of zinc or sphalerite under it to grow",
+      "dropTable": "1 x Galvania Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:garlic": {
+      "id": "cropsnh:garlic",
+      "name": "Garlic",
+      "unlocalisedName": "tile.witchery:garlicplant.name",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "450",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Garlic @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:garnydinia": {
+      "id": "cropsnh:garnydinia",
+      "name": "Garnydinia",
+      "unlocalisedName": "cropsnh_crops.garnydinia",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "850",
+      "growthRequirements": "Needs a block of red or yellow garnet or garnet sand under it to grow",
+      "dropTable": "1 x Exquisite Red Garnet @ 2.50% | 1 x Purified Red Garnet Ore @ 2.50% | 1 x Purified Yellow Garnet Ore @ 2.50% | 1 x Exquisite Yellow Garnet @ 2.50% | 1 x Yellow Garnet @ 22.50% | 1 x Red Garnet @ 22.50% | 1 x Yellow Garnet Dust @ 22.50% | 1 x Red Garnet Dust @ 22.50%",
+      "unresolved": false
+    },
+    "cropsnh:glintWeed": {
+      "id": "cropsnh:glintWeed",
+      "name": "Glint Weed",
+      "unlocalisedName": "tile.witchery:glintweed.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Glint Weed @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:glowflower": {
+      "id": "cropsnh:glowflower",
+      "name": "Glowflower",
+      "unlocalisedName": "cropsnh_crops.glowflower",
+      "soilType": "dirt",
+      "tier": 3,
+      "growthDuration": "2000",
+      "growthRequirements": "",
+      "dropTable": "2 x Glowflower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:glowheat": {
+      "id": "cropsnh:glowheat",
+      "name": "Glowheat",
+      "unlocalisedName": "cropsnh_crops.glowheat",
+      "soilType": "netherrack",
+      "tier": 4,
+      "growthDuration": "1500",
+      "growthRequirements": "Needs a block of glowstone under it to grow",
+      "dropTable": "1 x Glowstone Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:glowingCoral": {
+      "id": "cropsnh:glowingCoral",
+      "name": "Glowing Coral",
+      "unlocalisedName": "cropsnh_crops.glowingCoral",
+      "soilType": "farmland",
+      "tier": 5,
+      "growthDuration": "450",
+      "growthRequirements": "Needs a block of glowstone under it to grow",
+      "dropTable": "2 x Glowing Coral @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:glowshroom": {
+      "id": "cropsnh:glowshroom",
+      "name": "Glowshroom",
+      "unlocalisedName": "cropsnh_crops.glowshroom",
+      "soilType": "stone+dirt+mycelium+netherrack",
+      "tier": 3,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Glowshroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:godOfThunder": {
+      "id": "cropsnh:godOfThunder",
+      "name": "God of Thunder",
+      "unlocalisedName": "cropsnh_crops.godOfThunder",
+      "soilType": "stone",
+      "tier": 9,
+      "growthDuration": "3600",
+      "growthRequirements": "Needs a block of thorium or thorianite under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Thunder Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:goldOreBerry": {
+      "id": "cropsnh:goldOreBerry",
+      "name": "Gold Oreberry",
+      "unlocalisedName": "cropsnh_crops.goldOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of gold under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "6 x Gold Oreberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:goldfish": {
+      "id": "cropsnh:goldfish",
+      "name": "Goldfish",
+      "unlocalisedName": "cropsnh_crops.goldfish",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Goldfish @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:graniteLily": {
+      "id": "cropsnh:graniteLily",
+      "name": "Granite Lily",
+      "unlocalisedName": "cropsnh_crops.graniteLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of granite under it to grow",
+      "dropTable": "1 x Granite @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:grape": {
+      "id": "cropsnh:grape",
+      "name": "Grape",
+      "unlocalisedName": "cropsnh_crops.grape",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Grape @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:greenGlowshroom": {
+      "id": "cropsnh:greenGlowshroom",
+      "name": "Green Glowshroom",
+      "unlocalisedName": "cropsnh_crops.greenGlowshroom",
+      "soilType": "stone+dirt+mycelium+netherrack",
+      "tier": 3,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Green Glowshroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:hemp": {
+      "id": "cropsnh:hemp",
+      "name": "Hemp",
+      "unlocalisedName": "cropsnh_crops.hemp",
+      "soilType": "farmland",
+      "tier": 5,
+      "growthDuration": "800",
+      "growthRequirements": "",
+      "dropTable": "1 x Hemp Stem @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:hops": {
+      "id": "cropsnh:hops",
+      "name": "Hops",
+      "unlocalisedName": "cropsnh_crops.hops",
+      "soilType": "farmland",
+      "tier": 5,
+      "growthDuration": "2400",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Hops @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:huckleberry": {
+      "id": "cropsnh:huckleberry",
+      "name": "Huckleberry",
+      "unlocalisedName": "cropsnh_crops.huckleberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Huckleberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:indigo": {
+      "id": "cropsnh:indigo",
+      "name": "Indigo",
+      "unlocalisedName": "cropsnh_crops.indigo",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Indigo Blossom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:inkbloom": {
+      "id": "cropsnh:inkbloom",
+      "name": "Inkbloom",
+      "unlocalisedName": "cropsnh_crops.inkbloom",
+      "soilType": "dirt",
+      "tier": 4,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Ink Sac @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:iridine": {
+      "id": "cropsnh:iridine",
+      "name": "Iridine",
+      "unlocalisedName": "cropsnh_crops.iridine",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Needs a block of iridium under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Iridine Leaf @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:ironOreBerry": {
+      "id": "cropsnh:ironOreBerry",
+      "name": "Iron Oreberry",
+      "unlocalisedName": "cropsnh_crops.ironOreBerry",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of iron under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "6 x Iron Oreberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:ivy": {
+      "id": "cropsnh:ivy",
+      "name": "Ivy",
+      "unlocalisedName": "cropsnh_crops.ivy",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "2 x Ivy @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:knightmetalOreBerry": {
+      "id": "cropsnh:knightmetalOreBerry",
+      "name": "Knightly Oreberry",
+      "unlocalisedName": "cropsnh_crops.knightmetalOreBerry",
+      "soilType": "stone",
+      "tier": 8,
+      "growthDuration": "5500",
+      "growthRequirements": "Needs a block of knightmetal under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "4 x Armor Shard @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:lazulia": {
+      "id": "cropsnh:lazulia",
+      "name": "Lazulia",
+      "unlocalisedName": "cropsnh_crops.lazulia",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a block of lapis under it to grow",
+      "dropTable": "1 x Lapis Lazuli @ 33.33% | 1 x Lapis Dust @ 66.67%",
+      "unresolved": false
+    },
+    "cropsnh:lemon": {
+      "id": "cropsnh:lemon",
+      "name": "Lemon",
+      "unlocalisedName": "cropsnh_crops.lemon",
+      "soilType": "dirt",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "",
+      "dropTable": "1 x Lemon @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:liveroot": {
+      "id": "cropsnh:liveroot",
+      "name": "Liveroot",
+      "unlocalisedName": "cropsnh_crops.liveroot",
+      "soilType": "farmland",
+      "tier": 8,
+      "growthDuration": "4800",
+      "growthRequirements": "",
+      "dropTable": "1 x Liveroot @ 75.0% | 1 x Liveroot Dust @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:magicalNightshade": {
+      "id": "cropsnh:magicalNightshade",
+      "name": "Magical Nightshade",
+      "unlocalisedName": "cropsnh_crops.magicalNightshade",
+      "soilType": "farmland",
+      "tier": 13,
+      "growthDuration": "23436",
+      "growthRequirements": "Needs a block of shadow metal under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Magic Essence @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:malaxia": {
+      "id": "cropsnh:malaxia",
+      "name": "Malaxia",
+      "unlocalisedName": "cropsnh_crops.malaxia",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a block of copper under it to grow",
+      "dropTable": "1 x Tiny Pile of Copper Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:maloberry": {
+      "id": "cropsnh:maloberry",
+      "name": "Maloberry",
+      "unlocalisedName": "cropsnh_crops.maloberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "3 x Maloberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:manaBean": {
+      "id": "cropsnh:manaBean",
+      "name": "Mana Bean",
+      "unlocalisedName": "cropsnh_crops.manaBean",
+      "soilType": "thaumLogs",
+      "tier": 5,
+      "growthDuration": "2000",
+      "growthRequirements": "Needs a mixed crystal cluster under it to grow",
+      "dropTable": "1 x Mana Bean{Aspects:[0:{amount:1,key:\"perditio\"}]} @ 16.66% | 1 x Mana Bean{Aspects:[0:{amount:1,key:\"ordo\"}]} @ 16.66% | 1 x Mana Bean{Aspects:[0:{amount:1,key:\"ignis\"}]} @ 16.66% | 1 x Mana Bean{Aspects:[0:{amount:1,key:\"aer\"}]} @ 16.66% | 1 x Mana Bean{Aspects:[0:{amount:1,key:\"terra\"}]} @ 16.66% | 1 x Mana Bean{Aspects:[0:{amount:1,key:\"aqua\"}]} @ 16.66%",
+      "unresolved": false
+    },
+    "cropsnh:mandrake": {
+      "id": "cropsnh:mandrake",
+      "name": "Mandrake",
+      "unlocalisedName": "tile.witchery:mandrake.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Mandrake Root @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:marbleLily": {
+      "id": "cropsnh:marbleLily",
+      "name": "Marble Lily",
+      "unlocalisedName": "cropsnh_crops.marbleLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of marble under it to grow",
+      "dropTable": "9 x Marble Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:meatrose": {
+      "id": "cropsnh:meatrose",
+      "name": "Meatrose",
+      "unlocalisedName": "cropsnh_crops.meatrose",
+      "soilType": "dirt",
+      "tier": 7,
+      "growthDuration": "4200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Raw Porkchop @ 10.0% | 1 x Raw Chicken @ 10.0% | 1 x Raw Cod @ 10.0% | 1 x Raw Beef @ 10.0% | 1 x Pink Dye @ 60.0%",
+      "unresolved": false
+    },
+    "cropsnh:melon": {
+      "id": "cropsnh:melon",
+      "name": "Melon",
+      "unlocalisedName": "tile.melon.name",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Melon @ 33.33% | 4 x Melon Slice @ 66.66%",
+      "unresolved": false
+    },
+    "cropsnh:micadia": {
+      "id": "cropsnh:micadia",
+      "name": "Micadia",
+      "unlocalisedName": "cropsnh_crops.micadia",
+      "soilType": "stone",
+      "tier": 9,
+      "growthDuration": "1800",
+      "growthRequirements": "Needs a block of mica or cupronickel coil under it to grow",
+      "dropTable": "1 x Micadia Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:migrator": {
+      "id": "cropsnh:migrator",
+      "name": "Migrator",
+      "unlocalisedName": "cropsnh_crops.migrator",
+      "soilType": "global",
+      "tier": 1,
+      "growthDuration": "1",
+      "growthRequirements": "Invalid Soil! Break to get seed!",
+      "dropTable": "",
+      "unresolved": false
+    },
+    "cropsnh:milkWart": {
+      "id": "cropsnh:milkWart",
+      "name": "Milk Wart",
+      "unlocalisedName": "cropsnh_crops.milkWart",
+      "soilType": "farmland",
+      "tier": 6,
+      "growthDuration": "2400",
+      "growthRequirements": "",
+      "dropTable": "1 x Milk Wart @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:moss": {
+      "id": "cropsnh:moss",
+      "name": "Moss",
+      "unlocalisedName": "tile.moss.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Moss Patch @ 5.0% | 1 x Moss @ 30.0% | 1 x Tree Moss @ 65.0%",
+      "unresolved": false
+    },
+    "cropsnh:necrobloom": {
+      "id": "cropsnh:necrobloom",
+      "name": "Necrobloom",
+      "unlocalisedName": "cropsnh_crops.necrobloom",
+      "soilType": "farmland",
+      "tier": 3,
+      "growthDuration": "1800",
+      "growthRequirements": "",
+      "dropTable": "1 x Purple Dye @ 5.0% | 1 x Poison Powder @ 95.0%",
+      "unresolved": false
+    },
+    "cropsnh:netherStoneLily": {
+      "id": "cropsnh:netherStoneLily",
+      "name": "Nether Stone Lily",
+      "unlocalisedName": "cropsnh_crops.netherStoneLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of netherrack under it to grow",
+      "dropTable": "9 x Netherrack Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:netherwart": {
+      "id": "cropsnh:netherwart",
+      "name": "Nether Wart",
+      "unlocalisedName": "item.netherStalkSeeds.name",
+      "soilType": "soulsand",
+      "tier": 5,
+      "growthDuration": "2000",
+      "growthRequirements": "",
+      "dropTable": "1 x Nether Wart @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:nickelback": {
+      "id": "cropsnh:nickelback",
+      "name": "Nickelback",
+      "unlocalisedName": "cropsnh_crops.nickelback",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "1000",
+      "growthRequirements": "Needs a block of nickel under it to grow",
+      "dropTable": "1 x Nickelback @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:oilBerry": {
+      "id": "cropsnh:oilBerry",
+      "name": "Oil Berry",
+      "unlocalisedName": "cropsnh_crops.oilBerry",
+      "soilType": "sand+gravel+soulsand+oilSands",
+      "tier": 4,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "2 x Oil Berry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:olivia": {
+      "id": "cropsnh:olivia",
+      "name": "Olivia",
+      "unlocalisedName": "cropsnh_crops.olivia",
+      "soilType": "stone",
+      "tier": 2,
+      "growthDuration": "400",
+      "growthRequirements": "Needs a block of olivine garnet under it to grow",
+      "dropTable": "1 x Olivine @ 25.0% | 1 x Olivine Dust @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:onion": {
+      "id": "cropsnh:onion",
+      "name": "Onion",
+      "unlocalisedName": "cropsnh_crops.onion",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Onion @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:orangeTulip": {
+      "id": "cropsnh:orangeTulip",
+      "name": "Orange Tulip",
+      "unlocalisedName": "tile.flower2.tulipOrange.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Orange Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:osmianth": {
+      "id": "cropsnh:osmianth",
+      "name": "Osmianth",
+      "unlocalisedName": "cropsnh_crops.osmianth",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Needs a block of osmium under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Osmianth Flower @ 25.0%",
+      "unresolved": false
+    },
+    "cropsnh:oxeyeDaisy": {
+      "id": "cropsnh:oxeyeDaisy",
+      "name": "Oxeye Daisy",
+      "unlocalisedName": "tile.flower2.oxeyeDaisy.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Light Gray Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:papyrus": {
+      "id": "cropsnh:papyrus",
+      "name": "Papyrus",
+      "unlocalisedName": "cropsnh_crops.papyrus",
+      "soilType": "farmland",
+      "tier": 5,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Paper @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:pinkTulip": {
+      "id": "cropsnh:pinkTulip",
+      "name": "Pink Tulip",
+      "unlocalisedName": "tile.flower2.tulipPink.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Pink Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:platina": {
+      "id": "cropsnh:platina",
+      "name": "Platina",
+      "unlocalisedName": "cropsnh_crops.platina",
+      "soilType": "stone",
+      "tier": 11,
+      "growthDuration": "6600",
+      "growthRequirements": "Needs a block of platinum or sheldonite under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Platina Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:plumbilia": {
+      "id": "cropsnh:plumbilia",
+      "name": "Plumbilia",
+      "unlocalisedName": "cropsnh_crops.plumbilia",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a block of lead or galena under it to grow",
+      "dropTable": "1 x Plumbilia Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:plumbshade": {
+      "id": "cropsnh:plumbshade",
+      "name": "Plumbshade",
+      "unlocalisedName": "cropsnh_crops.plumbshade",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "2800",
+      "growthRequirements": "Needs a block of lead or galena under it to grow",
+      "dropTable": "1 x Tiny Pile of Lead Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:poppy": {
+      "id": "cropsnh:poppy",
+      "name": "Poppy",
+      "unlocalisedName": "tile.flower2.poppy.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Rose Red @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:potato": {
+      "id": "cropsnh:potato",
+      "name": "Potato",
+      "unlocalisedName": "item.potato.name",
+      "soilType": "farmland",
+      "tier": 1,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Potato @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:primordialBerry": {
+      "id": "cropsnh:primordialBerry",
+      "name": "Primordial Berry",
+      "unlocalisedName": "cropsnh_crops.primordialBerry",
+      "soilType": "farmland",
+      "tier": 16,
+      "growthDuration": "375000",
+      "growthRequirements": "",
+      "dropTable": "1 x Primordial Pearl @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:pumpkin": {
+      "id": "cropsnh:pumpkin",
+      "name": "Pumpkin",
+      "unlocalisedName": "tile.pumpkin.name",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "1000",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Pumpkin @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:purpleGlowshroom": {
+      "id": "cropsnh:purpleGlowshroom",
+      "name": "Purple Glowshroom",
+      "unlocalisedName": "cropsnh_crops.purpleGlowshroom",
+      "soilType": "stone+dirt+mycelium+netherrack",
+      "tier": 3,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Purple Glowshroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:purpleTulip": {
+      "id": "cropsnh:purpleTulip",
+      "name": "Purple Tulip",
+      "unlocalisedName": "cropsnh_crops.purpleTulip",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Purple Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:pyrolusium": {
+      "id": "cropsnh:pyrolusium",
+      "name": "Pyrolusium",
+      "unlocalisedName": "cropsnh_crops.pyrolusium",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "2400",
+      "growthRequirements": "Needs a block of manganese or pyrolusite under it to grow",
+      "dropTable": "1 x Pyrolusium Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:raspberry": {
+      "id": "cropsnh:raspberry",
+      "name": "Raspberry",
+      "unlocalisedName": "cropsnh_crops.raspberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "3 x Raspberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:reactoria": {
+      "id": "cropsnh:reactoria",
+      "name": "Reactoria",
+      "unlocalisedName": "cropsnh_crops.reactoria",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "4800",
+      "growthRequirements": "Needs a block of uranium, uranite, or pitchblende under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Reactoria Stem @ 25.0% | 1 x Reactoria Leaf @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:redGraniteLily": {
+      "id": "cropsnh:redGraniteLily",
+      "name": "Red Granite Lily",
+      "unlocalisedName": "cropsnh_crops.redGraniteLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of red granite under it to grow",
+      "dropTable": "9 x Red Granite Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:redMushroom": {
+      "id": "cropsnh:redMushroom",
+      "name": "Red Mushroom",
+      "unlocalisedName": "cropsnh_crops.redMushroom",
+      "soilType": "stone+dirt+mycelium",
+      "tier": 1,
+      "growthDuration": "400",
+      "growthRequirements": "Needs a light Level of 9 or lower",
+      "dropTable": "1 x Mushroom @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:redTulip": {
+      "id": "cropsnh:redTulip",
+      "name": "Red Tulip",
+      "unlocalisedName": "tile.flower2.tulipRed.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Rose Red @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:redstraw": {
+      "id": "cropsnh:redstraw",
+      "name": "Redstraw",
+      "unlocalisedName": "cropsnh_crops.redstraw",
+      "soilType": "farmland",
+      "tier": 6,
+      "growthDuration": "1500",
+      "growthRequirements": "Needs a light Level of 5 or higher | Needs a light Level of 12 or lower | Needs a block of redstone under it to grow",
+      "dropTable": "1 x Redstone Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:rubyne": {
+      "id": "cropsnh:rubyne",
+      "name": "Rubyne",
+      "unlocalisedName": "cropsnh_crops.rubyne",
+      "soilType": "stone",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a block of ruby under it to grow",
+      "dropTable": "1 x Ruby @ 25.0% | 1 x Ruby Dust @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:saguaroCactus": {
+      "id": "cropsnh:saguaroCactus",
+      "name": "Saguaro Cactus",
+      "unlocalisedName": "cropsnh_crops.saguaroCactus",
+      "soilType": "sand",
+      "tier": 4,
+      "growthDuration": "450",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "2 x Saguaro Cactus @ 50.0% | 3 x Saguaro Fruit @ 50.0%",
+      "unresolved": false
+    },
+    "cropsnh:saltyRoot": {
+      "id": "cropsnh:saltyRoot",
+      "name": "Salty Root",
+      "unlocalisedName": "cropsnh_crops.saltyRoot",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1600",
+      "growthRequirements": "",
+      "dropTable": "1 x Salty Root @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:sandLily": {
+      "id": "cropsnh:sandLily",
+      "name": "Sand Lily",
+      "unlocalisedName": "cropsnh_crops.sandLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of sand or sandstone under it to grow",
+      "dropTable": "4 x Sand @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:sapphirum": {
+      "id": "cropsnh:sapphirum",
+      "name": "Sapphirum",
+      "unlocalisedName": "cropsnh_crops.sapphirum",
+      "soilType": "stone",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a block of sapphire under it to grow",
+      "dropTable": "1 x Sapphire @ 25.0% | 1 x Sapphire Dust @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:scheelinium": {
+      "id": "cropsnh:scheelinium",
+      "name": "Scheelinium",
+      "unlocalisedName": "cropsnh_crops.scheelinium",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "2400",
+      "growthRequirements": "Needs a block of tungsten, scheelite, or tungstate under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Scheelinium Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:shimmerleaf": {
+      "id": "cropsnh:shimmerleaf",
+      "name": "Shimmerleaf",
+      "unlocalisedName": "cropsnh_crops.shimmerleaf",
+      "soilType": "dirt",
+      "tier": 5,
+      "growthDuration": "4000",
+      "growthRequirements": "Needs a block of quicksilver under it to grow",
+      "dropTable": "1 x Shimmerleaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:silviscus": {
+      "id": "cropsnh:silviscus",
+      "name": "Silviscus",
+      "unlocalisedName": "cropsnh_crops.silviscus",
+      "soilType": "stone",
+      "tier": 8,
+      "growthDuration": "3700",
+      "growthRequirements": "Needs a block of silver under it to grow",
+      "dropTable": "1 x Tiny Pile of Silver Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:skyberry": {
+      "id": "cropsnh:skyberry",
+      "name": "Skyberry",
+      "unlocalisedName": "cropsnh_crops.skyberry",
+      "soilType": "netherrack",
+      "tier": 4,
+      "growthDuration": "300",
+      "growthRequirements": "",
+      "dropTable": "2 x Skyberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:slimeplant": {
+      "id": "cropsnh:slimeplant",
+      "name": "Slimeplant",
+      "unlocalisedName": "cropsnh_crops.slimeplant",
+      "soilType": "dirt",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "",
+      "dropTable": "1 x Slimeball @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:snowbell": {
+      "id": "cropsnh:snowbell",
+      "name": "Snowbell",
+      "unlocalisedName": "tile.witchery:snowbell.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Cryolite Dust @ 2.50% | 1 x Snowball @ 10.0% | 1 x Icy Needle @ 89.0%",
+      "unresolved": false
+    },
+    "cropsnh:soulSandLily": {
+      "id": "cropsnh:soulSandLily",
+      "name": "Soul Sand Lily",
+      "unlocalisedName": "cropsnh_crops.soulSandLily",
+      "soilType": "stone",
+      "tier": 2,
+      "growthDuration": "2000",
+      "growthRequirements": "Needs a block of soul sand under it to grow",
+      "dropTable": "1 x Soul Sand @ 25.0%",
+      "unresolved": false
+    },
+    "cropsnh:spaceFlower": {
+      "id": "cropsnh:spaceFlower",
+      "name": "Space Flower",
+      "unlocalisedName": "cropsnh_crops.spaceFlower",
+      "soilType": "farmland",
+      "tier": 13,
+      "growthDuration": "15000",
+      "growthRequirements": "Needs a block from space under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Space Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:spanishMoss": {
+      "id": "cropsnh:spanishMoss",
+      "name": "Spanish Moss",
+      "unlocalisedName": "tile.witchery:spanishmoss.name",
+      "soilType": "farmland",
+      "tier": 7,
+      "growthDuration": "675",
+      "growthRequirements": "",
+      "dropTable": "1 x Spanish Moss @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:spidernip": {
+      "id": "cropsnh:spidernip",
+      "name": "Spidernip",
+      "unlocalisedName": "cropsnh_crops.spidernip",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "2400",
+      "growthRequirements": "",
+      "dropTable": "1 x Spider Eye @ 16.67% | 1 x Cobweb @ 16.67% | 1 x String @ 66.66%",
+      "unresolved": false
+    },
+    "cropsnh:starWart": {
+      "id": "cropsnh:starWart",
+      "name": "Star Wart",
+      "unlocalisedName": "cropsnh_crops.starWart",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Needs a block of nether star under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Star Wart @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:stargatium": {
+      "id": "cropsnh:stargatium",
+      "name": "Stargatium",
+      "unlocalisedName": "cropsnh_crops.stargatium",
+      "soilType": "stone",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Needs a block of naquadah under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Endstone Dust @ 25.0% | 1 x Stargatium Leaf @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:steeleafranks": {
+      "id": "cropsnh:steeleafranks",
+      "name": "Steeleafranks",
+      "unlocalisedName": "cropsnh_crops.steeleafranks",
+      "soilType": "stone",
+      "tier": 10,
+      "growthDuration": "6000",
+      "growthRequirements": "",
+      "dropTable": "1 x Steeleaf @ 25.0% | 1 x Steeleaf Dust @ 25.0%",
+      "unresolved": false
+    },
+    "cropsnh:stickyCane": {
+      "id": "cropsnh:stickyCane",
+      "name": "Sticky Cane",
+      "unlocalisedName": "cropsnh_crops.stickyCane",
+      "soilType": "sand+dirt",
+      "tier": 4,
+      "growthDuration": "200",
+      "growthRequirements": "",
+      "dropTable": "1 x Sticky Resin @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:stingberry": {
+      "id": "cropsnh:stingberry",
+      "name": "Stingberry",
+      "unlocalisedName": "cropsnh_crops.stingberry",
+      "soilType": "netherrack",
+      "tier": 4,
+      "growthDuration": "300",
+      "growthRequirements": "",
+      "dropTable": "2 x Stingberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:stoneLily": {
+      "id": "cropsnh:stoneLily",
+      "name": "Stone Lily",
+      "unlocalisedName": "cropsnh_crops.stoneLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of stone under it to grow",
+      "dropTable": "9 x Stone Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:strawberry": {
+      "id": "cropsnh:strawberry",
+      "name": "Strawberry",
+      "unlocalisedName": "cropsnh_crops.strawberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "200",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Strawberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:sugarBeet": {
+      "id": "cropsnh:sugarBeet",
+      "name": "Sugar Beet",
+      "unlocalisedName": "cropsnh_crops.sugarBeet",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "1 x Sugar Beet @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:sugarCane": {
+      "id": "cropsnh:sugarCane",
+      "name": "Sugar Cane",
+      "unlocalisedName": "cropsnh_crops.sugarCane",
+      "soilType": "sand+dirt",
+      "tier": 2,
+      "growthDuration": "400",
+      "growthRequirements": "",
+      "dropTable": "2 x Sugar Canes @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:tea": {
+      "id": "cropsnh:tea",
+      "name": "Tea",
+      "unlocalisedName": "cropsnh_crops.tea",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "2400",
+      "growthRequirements": "",
+      "dropTable": "1 x Tea Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:tearstalks": {
+      "id": "cropsnh:tearstalks",
+      "name": "Tearstalks",
+      "unlocalisedName": "cropsnh_crops.tearstalks",
+      "soilType": "farmland",
+      "tier": 8,
+      "growthDuration": "4800",
+      "growthRequirements": "",
+      "dropTable": "1 x Ghast Tear @ 66.66%",
+      "unresolved": false
+    },
+    "cropsnh:thauminiteOreBerry": {
+      "id": "cropsnh:thauminiteOreBerry",
+      "name": "Thauminite Oreberry",
+      "unlocalisedName": "cropsnh_crops.thauminiteOreBerry",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "4500",
+      "growthRequirements": "Needs a block of thauminite under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "1 x Thauminite Nugget @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:thaumiumOreBerry": {
+      "id": "cropsnh:thaumiumOreBerry",
+      "name": "Thaumium Oreberry",
+      "unlocalisedName": "cropsnh_crops.thaumiumOreBerry",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "3000",
+      "growthRequirements": "Needs a block of thaumium under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "1 x Thaumium Nugget @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:thiosulfine": {
+      "id": "cropsnh:thiosulfine",
+      "name": "Thiosulfine",
+      "unlocalisedName": "cropsnh_crops.thiosulfine",
+      "soilType": "stone",
+      "tier": 6,
+      "growthDuration": "1200",
+      "growthRequirements": "Needs a block of sulfur or sphalerite under it to grow",
+      "dropTable": "1 x Thiosulfine Flower @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:thornvine": {
+      "id": "cropsnh:thornvine",
+      "name": "Thornvine",
+      "unlocalisedName": "cropsnh_crops.thornvine",
+      "soilType": "netherrack",
+      "tier": 3,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "2 x Thornvines @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:tinOreBerry": {
+      "id": "cropsnh:tinOreBerry",
+      "name": "Tin Oreberry",
+      "unlocalisedName": "cropsnh_crops.tinOreBerry",
+      "soilType": "stone",
+      "tier": 4,
+      "growthDuration": "6000",
+      "growthRequirements": "Needs a block of tin under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "6 x Tin Oreberry @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:tine": {
+      "id": "cropsnh:tine",
+      "name": "Tine",
+      "unlocalisedName": "cropsnh_crops.tine",
+      "soilType": "stone",
+      "tier": 5,
+      "growthDuration": "1000",
+      "growthRequirements": "Needs a block of tin under it to grow",
+      "dropTable": "1 x Tine Twig @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:titania": {
+      "id": "cropsnh:titania",
+      "name": "Titania",
+      "unlocalisedName": "cropsnh_crops.titania",
+      "soilType": "stone",
+      "tier": 9,
+      "growthDuration": "1800",
+      "growthRequirements": "Needs a block of titanium, ilmenite, or rutile under it to grow | Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x Titania Leaf @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:tomato": {
+      "id": "cropsnh:tomato",
+      "name": "Tomato",
+      "unlocalisedName": "cropsnh_crops.tomato",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "800",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Max Tomato @ 25.0% | 1 x Tomato @ 75.0%",
+      "unresolved": false
+    },
+    "cropsnh:torchberry": {
+      "id": "cropsnh:torchberry",
+      "name": "Torchberry",
+      "unlocalisedName": "cropsnh_crops.torchberry",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "150",
+      "growthRequirements": "Needs a light Level of 10 or lower",
+      "dropTable": "1 x Torchberries @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:transformium": {
+      "id": "cropsnh:transformium",
+      "name": "Transformium",
+      "unlocalisedName": "cropsnh_crops.transformium",
+      "soilType": "farmland",
+      "tier": 12,
+      "growthDuration": "7200",
+      "growthRequirements": "Can only be harvested in the Industrial Farm",
+      "dropTable": "1 x UUM Berry @ 10.0% | 1 x UUA Berry @ 90.0%",
+      "unresolved": false
+    },
+    "cropsnh:trollplant": {
+      "id": "cropsnh:trollplant",
+      "name": "Trollplant",
+      "unlocalisedName": "cropsnh_crops.trollplant",
+      "soilType": "brick",
+      "tier": 6,
+      "growthDuration": "4800",
+      "growthRequirements": "",
+      "dropTable": "1 x Plutonium 241 Dust @ 12.50% | 1 x Scrap @ 12.50% | 1 x Plantball @ 12.50% | 1 x Spinel @ 62.50%",
+      "unresolved": false
+    },
+    "cropsnh:tuffLily": {
+      "id": "cropsnh:tuffLily",
+      "name": "Tuff Lily",
+      "unlocalisedName": "cropsnh_crops.tuffLily",
+      "soilType": "stone",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "Needs a block of tuff under it to grow",
+      "dropTable": "9 x Tuff Dust @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:turnip": {
+      "id": "cropsnh:turnip",
+      "name": "Turnip",
+      "unlocalisedName": "cropsnh_crops.turnip",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "450",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Turnip @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:vine": {
+      "id": "cropsnh:vine",
+      "name": "Vine",
+      "unlocalisedName": "cropsnh_crops.vine",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "2 x Vines @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:voidOreBerry": {
+      "id": "cropsnh:voidOreBerry",
+      "name": "Void Metal Oreberry",
+      "unlocalisedName": "cropsnh_crops.voidOreBerry",
+      "soilType": "stone",
+      "tier": 7,
+      "growthDuration": "4500",
+      "growthRequirements": "Needs a block of void under it to grow | Needs a light Level of 10 or lower",
+      "dropTable": "1 x Void Metal Nugget @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:waterArtichoke": {
+      "id": "cropsnh:waterArtichoke",
+      "name": "Water Artichoke",
+      "unlocalisedName": "tile.witchery:artichoke.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Water Artichoke Globe @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:waterLily": {
+      "id": "cropsnh:waterLily",
+      "name": "Water Lily",
+      "unlocalisedName": "cropsnh_crops.waterLily",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "450",
+      "growthRequirements": "",
+      "dropTable": "2 x Pink Dye @ 200.0% | 2 x Lily Pad @ 800.0%",
+      "unresolved": false
+    },
+    "cropsnh:weed": {
+      "id": "cropsnh:weed",
+      "name": "Weed",
+      "unlocalisedName": "cropsnh_crops.weed",
+      "soilType": "global",
+      "tier": 1,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "",
+      "unresolved": false
+    },
+    "cropsnh:wheat": {
+      "id": "cropsnh:wheat",
+      "name": "Wheat",
+      "unlocalisedName": "item.wheat.name",
+      "soilType": "farmland",
+      "tier": 1,
+      "growthDuration": "1000",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Wheat @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:whiteTulip": {
+      "id": "cropsnh:whiteTulip",
+      "name": "White Tulip",
+      "unlocalisedName": "tile.flower2.tulipWhite.name",
+      "soilType": "dirt",
+      "tier": 2,
+      "growthDuration": "600",
+      "growthRequirements": "",
+      "dropTable": "1 x Light Gray Dye @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:wildCarrot": {
+      "id": "cropsnh:wildCarrot",
+      "name": "Wild Carrot",
+      "unlocalisedName": "cropsnh_crops.wildCarrot",
+      "soilType": "farmland",
+      "tier": 2,
+      "growthDuration": "450",
+      "growthRequirements": "Needs a light Level of 9 or higher",
+      "dropTable": "1 x Wild Carrots @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:withereed": {
+      "id": "cropsnh:withereed",
+      "name": "Withereed",
+      "unlocalisedName": "cropsnh_crops.withereed",
+      "soilType": "stone",
+      "tier": 8,
+      "growthDuration": "4800",
+      "growthRequirements": "Needs a block of coal under it to grow",
+      "dropTable": "1 x Wither Skeleton Skull @ 1.29% | 1 x Skeleton Skull @ 2.58% | 1 x Coal @ 33.33% | 1 x Coal Dust @ 66.67%",
+      "unresolved": false
+    },
+    "cropsnh:wolfsbane": {
+      "id": "cropsnh:wolfsbane",
+      "name": "Wolfsbane",
+      "unlocalisedName": "tile.witchery:wolfsbane.name",
+      "soilType": "farmland",
+      "tier": 4,
+      "growthDuration": "1100",
+      "growthRequirements": "",
+      "dropTable": "1 x Wolfsbane @ 100.0%",
+      "unresolved": false
+    },
+    "cropsnh:zomplant": {
+      "id": "cropsnh:zomplant",
+      "name": "Zomplant",
+      "unlocalisedName": "cropsnh_crops.zomplant",
+      "soilType": "graveyard",
+      "tier": 3,
+      "growthDuration": "1800",
+      "growthRequirements": "",
+      "dropTable": "1 x Zombie Head @ 0.50% | 1 x Zombie Brain @ 1.50% | 1 x Rotten Flesh @ 98.0%",
+      "unresolved": false
+    }
+  },
+  "deterministicRecipes": [
+    {
+      "id": "det_0",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiOak",
+      "parents": [
+        "cropsnh:wheat",
+        "cropsnh:brownMushroom"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_1",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiBirch",
+      "parents": [
+        "cropsnh:bonsaiOak",
+        "cropsnh:sugarCane"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_2",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiSpruce",
+      "parents": [
+        "cropsnh:bonsaiOak",
+        "cropsnh:pumpkin"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_3",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiDarkOak",
+      "parents": [
+        "cropsnh:bonsaiSpruce",
+        "cropsnh:bonsaiOak"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_4",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiAcacia",
+      "parents": [
+        "cropsnh:bonsaiOak",
+        "cropsnh:cactus"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_5",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiJungle",
+      "parents": [
+        "cropsnh:bonsaiOak",
+        "cropsnh:vine"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_6",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiRubber",
+      "parents": [
+        "cropsnh:bonsaiJungle",
+        "cropsnh:bonsaiSpruce"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_7",
+      "type": "deterministic",
+      "output": "cropsnh:bonsaiSlimy",
+      "parents": [
+        "cropsnh:slimeplant",
+        "cropsnh:bonsaiJungle",
+        "cropsnh:bonsaiRubber"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_8",
+      "type": "deterministic",
+      "output": "cropsnh:bamboo",
+      "parents": [
+        "cropsnh:bonsaiJungle",
+        "cropsnh:vine"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_9",
+      "type": "deterministic",
+      "output": "cropsnh:eyebulb",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:redTulip"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_10",
+      "type": "deterministic",
+      "output": "cropsnh:floweringVine",
+      "parents": [
+        "cropsnh:oxeyeDaisy",
+        "cropsnh:ivy"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_11",
+      "type": "deterministic",
+      "output": "cropsnh:glowflower",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:dandelion"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_12",
+      "type": "deterministic",
+      "output": "cropsnh:glowingCoral",
+      "parents": [
+        "cropsnh:glowflower",
+        "cropsnh:waterLily"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_13",
+      "type": "deterministic",
+      "output": "cropsnh:glowshroom",
+      "parents": [
+        "cropsnh:blueGlowshroom",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:purpleGlowshroom"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Natura"
+      ]
+    },
+    {
+      "id": "det_14",
+      "type": "deterministic",
+      "output": "cropsnh:ivy",
+      "parents": [
+        "cropsnh:vine",
+        "cropsnh:bonsaiSpruce"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_15",
+      "type": "deterministic",
+      "output": "cropsnh:moss",
+      "parents": [
+        "cropsnh:ivy",
+        "cropsnh:floweringVine"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_16",
+      "type": "deterministic",
+      "output": "cropsnh:fertilia",
+      "parents": [
+        "cropsnh:corium",
+        "cropsnh:corpseplant"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_17",
+      "type": "deterministic",
+      "output": "cropsnh:flax",
+      "parents": [
+        "cropsnh:wheat",
+        "cropsnh:azureBluet"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_18",
+      "type": "deterministic",
+      "output": "cropsnh:hemp",
+      "parents": [
+        "cropsnh:flax",
+        "cropsnh:papyrus"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_19",
+      "type": "deterministic",
+      "output": "cropsnh:bopBerry",
+      "parents": [
+        "cropsnh:poppy",
+        "cropsnh:blackberry"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_20",
+      "type": "deterministic",
+      "output": "cropsnh:turnip",
+      "parents": [
+        "cropsnh:potato",
+        "cropsnh:bopBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_21",
+      "type": "deterministic",
+      "output": "cropsnh:wildCarrot",
+      "parents": [
+        "cropsnh:carrot",
+        "cropsnh:bopBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_22",
+      "type": "deterministic",
+      "output": "cropsnh:barley",
+      "parents": [
+        "cropsnh:bamboo",
+        "cropsnh:wheat"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Natura"
+      ]
+    },
+    {
+      "id": "det_23",
+      "type": "deterministic",
+      "output": "cropsnh:blackberry",
+      "parents": [
+        "cropsnh:strawberry",
+        "cropsnh:blueberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_24",
+      "type": "deterministic",
+      "output": "cropsnh:blueberry",
+      "parents": [
+        "cropsnh:azureBluet",
+        "cropsnh:bonsaiOak"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_25",
+      "type": "deterministic",
+      "output": "cropsnh:maloberry",
+      "parents": [
+        "cropsnh:orangeTulip",
+        "cropsnh:blueberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_26",
+      "type": "deterministic",
+      "output": "cropsnh:raspberry",
+      "parents": [
+        "cropsnh:redTulip",
+        "cropsnh:oxeyeDaisy"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_27",
+      "type": "deterministic",
+      "output": "cropsnh:saguaroCactus",
+      "parents": [
+        "cropsnh:cactus",
+        "cropsnh:sandLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_28",
+      "type": "deterministic",
+      "output": "cropsnh:strawberry",
+      "parents": [
+        "cropsnh:wheat",
+        "cropsnh:raspberry"
+      ],
+      "conditions": [
+        "Requires mod(s): PamsHarvestCraft"
+      ]
+    },
+    {
+      "id": "det_29",
+      "type": "deterministic",
+      "output": "cropsnh:chilly",
+      "parents": [
+        "cropsnh:cactus",
+        "cropsnh:cocoa"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_30",
+      "type": "deterministic",
+      "output": "cropsnh:coffee",
+      "parents": [
+        "cropsnh:cocoa",
+        "cropsnh:bonsaiAcacia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_31",
+      "type": "deterministic",
+      "output": "cropsnh:cucumber",
+      "parents": [
+        "cropsnh:melon",
+        "cropsnh:carrot"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_32",
+      "type": "deterministic",
+      "output": "cropsnh:grape",
+      "parents": [
+        "cropsnh:blueberry",
+        "cropsnh:blackberry"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_33",
+      "type": "deterministic",
+      "output": "cropsnh:hops",
+      "parents": [
+        "cropsnh:hemp",
+        "cropsnh:dandelion"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_34",
+      "type": "deterministic",
+      "output": "cropsnh:huckleberry",
+      "parents": [
+        "cropsnh:blackberry",
+        "cropsnh:grape"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_35",
+      "type": "deterministic",
+      "output": "cropsnh:lemon",
+      "parents": [
+        "cropsnh:bonsaiOak",
+        "cropsnh:bonsaiAcacia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_36",
+      "type": "deterministic",
+      "output": "cropsnh:onion",
+      "parents": [
+        "cropsnh:allium",
+        "cropsnh:carrot"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_37",
+      "type": "deterministic",
+      "output": "cropsnh:sugarBeet",
+      "parents": [
+        "cropsnh:sugarCane",
+        "cropsnh:allium"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_38",
+      "type": "deterministic",
+      "output": "cropsnh:tea",
+      "parents": [
+        "cropsnh:blueberry",
+        "cropsnh:bonsaiJungle"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_39",
+      "type": "deterministic",
+      "output": "cropsnh:tomato",
+      "parents": [
+        "cropsnh:onion",
+        "cropsnh:redTulip"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_40",
+      "type": "deterministic",
+      "output": "cropsnh:dayflower",
+      "parents": [
+        "cropsnh:azureBluet",
+        "cropsnh:blueOrchid"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_41",
+      "type": "deterministic",
+      "output": "cropsnh:malaxia",
+      "parents": [
+        "cropsnh:orangeTulip",
+        "cropsnh:pumpkin",
+        "cropsnh:stoneLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_42",
+      "type": "deterministic",
+      "output": "cropsnh:plumbshade",
+      "parents": [
+        "cropsnh:azureBluet",
+        "cropsnh:malaxia",
+        "cropsnh:blackGraniteLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_43",
+      "type": "deterministic",
+      "output": "cropsnh:silviscus",
+      "parents": [
+        "cropsnh:cassitine",
+        "cropsnh:malaxia",
+        "cropsnh:marbleLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_44",
+      "type": "deterministic",
+      "output": "cropsnh:cassitine",
+      "parents": [
+        "cropsnh:malaxia",
+        "cropsnh:stoneLily",
+        "cropsnh:marbleLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_45",
+      "type": "deterministic",
+      "output": "cropsnh:stickyCane",
+      "parents": [
+        "cropsnh:bonsaiJungle",
+        "cropsnh:sugarCane"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_46",
+      "type": "deterministic",
+      "output": "cropsnh:purpleTulip",
+      "parents": [
+        "cropsnh:redTulip",
+        "cropsnh:blueOrchid"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_47",
+      "type": "deterministic",
+      "output": "cropsnh:necrobloom",
+      "parents": [
+        "cropsnh:spidernip",
+        "cropsnh:purpleTulip"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_48",
+      "type": "deterministic",
+      "output": "cropsnh:argentia",
+      "parents": [
+        "cropsnh:plumbilia",
+        "cropsnh:tine"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_49",
+      "type": "deterministic",
+      "output": "cropsnh:auronia",
+      "parents": [
+        "cropsnh:plumbilia",
+        "cropsnh:coppon"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_50",
+      "type": "deterministic",
+      "output": "cropsnh:bauxia",
+      "parents": [
+        "cropsnh:galvania",
+        "cropsnh:nickelback"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_51",
+      "type": "deterministic",
+      "output": "cropsnh:bobsYerUncleRanks",
+      "parents": [
+        "cropsnh:diareed",
+        "cropsnh:olivia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_52",
+      "type": "deterministic",
+      "output": "cropsnh:canola",
+      "parents": [
+        "cropsnh:oxeyeDaisy",
+        "cropsnh:wheat"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_53",
+      "type": "deterministic",
+      "output": "cropsnh:coppon",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:netherStoneLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_54",
+      "type": "deterministic",
+      "output": "cropsnh:diareed",
+      "parents": [
+        "cropsnh:withereed",
+        "cropsnh:evilOre"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_55",
+      "type": "deterministic",
+      "output": "cropsnh:evilOre",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:soulSandLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_56",
+      "type": "deterministic",
+      "output": "cropsnh:ferrofern",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:blackGraniteLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_57",
+      "type": "deterministic",
+      "output": "cropsnh:galvania",
+      "parents": [
+        "cropsnh:tine",
+        "cropsnh:ferrofern"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_58",
+      "type": "deterministic",
+      "output": "cropsnh:thiosulfine",
+      "parents": [
+        "cropsnh:galvania",
+        "cropsnh:plumbilia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_59",
+      "type": "deterministic",
+      "output": "cropsnh:garnydinia",
+      "parents": [
+        "cropsnh:diareed",
+        "cropsnh:redstraw"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_60",
+      "type": "deterministic",
+      "output": "cropsnh:glowheat",
+      "parents": [
+        "cropsnh:glowflower",
+        "cropsnh:wheat"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_61",
+      "type": "deterministic",
+      "output": "cropsnh:godOfThunder",
+      "parents": [
+        "cropsnh:bobsYerUncleRanks",
+        "cropsnh:withereed"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_62",
+      "type": "deterministic",
+      "output": "cropsnh:indigo",
+      "parents": [
+        "cropsnh:dayflower",
+        "cropsnh:blueOrchid"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_63",
+      "type": "deterministic",
+      "output": "cropsnh:iridine",
+      "parents": [
+        "cropsnh:scheelinium",
+        "cropsnh:platina"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_64",
+      "type": "deterministic",
+      "output": "cropsnh:lazulia",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:indigo"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_65",
+      "type": "deterministic",
+      "output": "cropsnh:liveroot",
+      "parents": [
+        "cropsnh:torchberry",
+        "cropsnh:bonsaiDarkOak"
+      ],
+      "conditions": [
+        "Requires mod(s): TwilightForest"
+      ]
+    },
+    {
+      "id": "det_66",
+      "type": "deterministic",
+      "output": "cropsnh:magicalNightshade",
+      "parents": [
+        "cropsnh:primordialBerry",
+        "cropsnh:manaBean",
+        "cropsnh:cinderpearl",
+        "cropsnh:shimmerleaf"
+      ],
+      "conditions": [
+        "Breeding machine only",
+        "Requires mod(s): Thaumcraft, ThaumicTinkerer"
+      ]
+    },
+    {
+      "id": "det_67",
+      "type": "deterministic",
+      "output": "cropsnh:micadia",
+      "parents": [
+        "cropsnh:tine",
+        "cropsnh:bauxia"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_68",
+      "type": "deterministic",
+      "output": "cropsnh:milkWart",
+      "parents": [
+        "cropsnh:corium",
+        "cropsnh:netherwart"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_69",
+      "type": "deterministic",
+      "output": "cropsnh:nickelback",
+      "parents": [
+        "cropsnh:ferrofern",
+        "cropsnh:coppon"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_70",
+      "type": "deterministic",
+      "output": "cropsnh:oilBerry",
+      "parents": [
+        "cropsnh:soulSandLily",
+        "cropsnh:withereed"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_71",
+      "type": "deterministic",
+      "output": "cropsnh:olivia",
+      "parents": [
+        "cropsnh:endStoneLily",
+        "cropsnh:evilOre"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_72",
+      "type": "deterministic",
+      "output": "cropsnh:osmianth",
+      "parents": [
+        "cropsnh:platina",
+        "cropsnh:scheelinium"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_73",
+      "type": "deterministic",
+      "output": "cropsnh:papyrus",
+      "parents": [
+        "cropsnh:corium",
+        "cropsnh:bonsaiBirch"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_74",
+      "type": "deterministic",
+      "output": "cropsnh:platina",
+      "parents": [
+        "cropsnh:diareed",
+        "cropsnh:rubyne"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_75",
+      "type": "deterministic",
+      "output": "cropsnh:plumbilia",
+      "parents": [
+        "cropsnh:coppon",
+        "cropsnh:withereed"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_76",
+      "type": "deterministic",
+      "output": "cropsnh:pyrolusium",
+      "parents": [
+        "cropsnh:nickelback",
+        "cropsnh:bauxia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_77",
+      "type": "deterministic",
+      "output": "cropsnh:reactoria",
+      "parents": [
+        "cropsnh:titania",
+        "cropsnh:godOfThunder"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_78",
+      "type": "deterministic",
+      "output": "cropsnh:redstraw",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:wheat"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_79",
+      "type": "deterministic",
+      "output": "cropsnh:rubyne",
+      "parents": [
+        "cropsnh:redstraw",
+        "cropsnh:diareed"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_80",
+      "type": "deterministic",
+      "output": "cropsnh:saltyRoot",
+      "parents": [
+        "cropsnh:sugarBeet",
+        "cropsnh:canola"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_81",
+      "type": "deterministic",
+      "output": "cropsnh:sapphirum",
+      "parents": [
+        "cropsnh:evilOre",
+        "cropsnh:lazulia"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_82",
+      "type": "deterministic",
+      "output": "cropsnh:scheelinium",
+      "parents": [
+        "cropsnh:titania",
+        "cropsnh:pyrolusium",
+        "cropsnh:endStoneLily"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_83",
+      "type": "deterministic",
+      "output": "cropsnh:spaceFlower",
+      "parents": [
+        "cropsnh:endStoneLily",
+        "cropsnh:titania"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_84",
+      "type": "deterministic",
+      "output": "cropsnh:stargatium",
+      "parents": [
+        "cropsnh:iridine",
+        "cropsnh:trollplant"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_85",
+      "type": "deterministic",
+      "output": "cropsnh:starWart",
+      "parents": [
+        "cropsnh:withereed",
+        "cropsnh:titania",
+        "cropsnh:godOfThunder"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_86",
+      "type": "deterministic",
+      "output": "cropsnh:steeleafranks",
+      "parents": [
+        "cropsnh:torchberry",
+        "cropsnh:knightmetalOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): TwilightForest"
+      ]
+    },
+    {
+      "id": "det_87",
+      "type": "deterministic",
+      "output": "cropsnh:tine",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:bonsaiSpruce"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_88",
+      "type": "deterministic",
+      "output": "cropsnh:titania",
+      "parents": [
+        "cropsnh:bauxia",
+        "cropsnh:redstraw"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_89",
+      "type": "deterministic",
+      "output": "cropsnh:transformium",
+      "parents": [
+        "cropsnh:trollplant",
+        "cropsnh:bauxia",
+        "cropsnh:titania"
+      ],
+      "conditions": [
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_90",
+      "type": "deterministic",
+      "output": "cropsnh:trollplant",
+      "parents": [
+        "cropsnh:goldfish",
+        "cropsnh:reactoria",
+        "cropsnh:fertilia"
+      ],
+      "conditions": [
+        "new MachineBreedingCatalystRequirement().addOreDict(\"dustSmallPlutonium241\", 1)",
+        "new MachineBreedingCatalystRequirement().addOreDict(\"stickRedAlloy\", 64)",
+        "new MachineBreedingCatalystRequirement().addItem(new ItemStack(Blocks.brick_block, 5))",
+        "Breeding machine only"
+      ]
+    },
+    {
+      "id": "det_91",
+      "type": "deterministic",
+      "output": "cropsnh:withereed",
+      "parents": [
+        "cropsnh:basaltLily",
+        "cropsnh:blackGraniteLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_92",
+      "type": "deterministic",
+      "output": "cropsnh:inkbloom",
+      "parents": [
+        "cropsnh:blackberry",
+        "cropsnh:goldfish"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_93",
+      "type": "deterministic",
+      "output": "cropsnh:blazereed",
+      "parents": [
+        "cropsnh:sugarCane",
+        "cropsnh:cinderpearl"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft"
+      ]
+    },
+    {
+      "id": "det_94",
+      "type": "deterministic",
+      "output": "cropsnh:corium",
+      "parents": [
+        "cropsnh:wheat",
+        "cropsnh:cocoa"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_95",
+      "type": "deterministic",
+      "output": "cropsnh:corpseplant",
+      "parents": [
+        "cropsnh:zomplant",
+        "cropsnh:eyebulb"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_96",
+      "type": "deterministic",
+      "output": "cropsnh:creeperweed",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:withereed",
+        "cropsnh:saltyRoot"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_97",
+      "type": "deterministic",
+      "output": "cropsnh:eggPlant",
+      "parents": [
+        "cropsnh:corium",
+        "cropsnh:oxeyeDaisy"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_98",
+      "type": "deterministic",
+      "output": "cropsnh:enderbloom",
+      "parents": [
+        "cropsnh:endStoneLily",
+        "cropsnh:creeperweed"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_99",
+      "type": "deterministic",
+      "output": "cropsnh:goldfish",
+      "parents": [
+        "cropsnh:waterLily",
+        "cropsnh:waterArtichoke",
+        "cropsnh:mandrake"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_100",
+      "type": "deterministic",
+      "output": "cropsnh:meatrose",
+      "parents": [
+        "cropsnh:goldfish",
+        "cropsnh:eggPlant",
+        "cropsnh:corium"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_101",
+      "type": "deterministic",
+      "output": "cropsnh:slimeplant",
+      "parents": [
+        "cropsnh:blueOrchid",
+        "cropsnh:clayLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_102",
+      "type": "deterministic",
+      "output": "cropsnh:spidernip",
+      "parents": [
+        "cropsnh:flax",
+        "cropsnh:hemp",
+        "cropsnh:zomplant"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_103",
+      "type": "deterministic",
+      "output": "cropsnh:tearstalks",
+      "parents": [
+        "cropsnh:goldfish",
+        "cropsnh:soulSandLily",
+        "cropsnh:netherStoneLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_104",
+      "type": "deterministic",
+      "output": "cropsnh:zomplant",
+      "parents": [
+        "cropsnh:withereed",
+        "cropsnh:eyebulb"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty"
+      ]
+    },
+    {
+      "id": "det_105",
+      "type": "deterministic",
+      "output": "cropsnh:blightberry",
+      "parents": [
+        "cropsnh:maloberry",
+        "cropsnh:raspberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_106",
+      "type": "deterministic",
+      "output": "cropsnh:duskberry",
+      "parents": [
+        "cropsnh:inkbloom",
+        "cropsnh:blackberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_107",
+      "type": "deterministic",
+      "output": "cropsnh:skyberry",
+      "parents": [
+        "cropsnh:dayflower",
+        "cropsnh:blueberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_108",
+      "type": "deterministic",
+      "output": "cropsnh:stingberry",
+      "parents": [
+        "cropsnh:thornvine",
+        "cropsnh:saguaroCactus"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_109",
+      "type": "deterministic",
+      "output": "cropsnh:cotton",
+      "parents": [
+        "cropsnh:flax",
+        "cropsnh:hemp"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_110",
+      "type": "deterministic",
+      "output": "cropsnh:thornvine",
+      "parents": [
+        "cropsnh:vine",
+        "cropsnh:cactus"
+      ],
+      "conditions": [
+        "Requires mod(s): Natura"
+      ]
+    },
+    {
+      "id": "det_111",
+      "type": "deterministic",
+      "output": "cropsnh:blueGlowshroom",
+      "parents": [
+        "cropsnh:blueOrchid",
+        "cropsnh:glowflower"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Natura"
+      ]
+    },
+    {
+      "id": "det_112",
+      "type": "deterministic",
+      "output": "cropsnh:greenGlowshroom",
+      "parents": [
+        "cropsnh:cactus",
+        "cropsnh:glowflower"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Natura"
+      ]
+    },
+    {
+      "id": "det_113",
+      "type": "deterministic",
+      "output": "cropsnh:purpleGlowshroom",
+      "parents": [
+        "cropsnh:indigo",
+        "cropsnh:glowflower"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Natura"
+      ]
+    },
+    {
+      "id": "det_114",
+      "type": "deterministic",
+      "output": "cropsnh:aluminiumOreBerry",
+      "parents": [
+        "cropsnh:goldOreBerry",
+        "cropsnh:essenceOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_115",
+      "type": "deterministic",
+      "output": "cropsnh:arditeOreBerry",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:coppon",
+        "cropsnh:copperOreBerry",
+        "cropsnh:malaxia"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_116",
+      "type": "deterministic",
+      "output": "cropsnh:cobaltOreBerry",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:arditeOreBerry",
+        "cropsnh:lazulia",
+        "cropsnh:goldOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_117",
+      "type": "deterministic",
+      "output": "cropsnh:copperOreBerry",
+      "parents": [
+        "cropsnh:malaxia",
+        "cropsnh:bopBerry",
+        "cropsnh:stoneLily"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_118",
+      "type": "deterministic",
+      "output": "cropsnh:essenceOreBerry",
+      "parents": [
+        "cropsnh:creeperweed",
+        "cropsnh:zomplant",
+        "cropsnh:spidernip",
+        "cropsnh:tearstalks"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_119",
+      "type": "deterministic",
+      "output": "cropsnh:goldOreBerry",
+      "parents": [
+        "cropsnh:copperOreBerry",
+        "cropsnh:ironOreBerry",
+        "cropsnh:tinOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_120",
+      "type": "deterministic",
+      "output": "cropsnh:ironOreBerry",
+      "parents": [
+        "cropsnh:tinOreBerry",
+        "cropsnh:stoneLily"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_121",
+      "type": "deterministic",
+      "output": "cropsnh:tinOreBerry",
+      "parents": [
+        "cropsnh:cassitine",
+        "cropsnh:bopBerry",
+        "cropsnh:stoneLily"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_122",
+      "type": "deterministic",
+      "output": "cropsnh:knightmetalOreBerry",
+      "parents": [
+        "cropsnh:ironOreBerry",
+        "cropsnh:torchberry",
+        "cropsnh:bonsaiDarkOak"
+      ],
+      "conditions": [
+        "Requires mod(s): TinkerConstruct, TwilightForest"
+      ]
+    },
+    {
+      "id": "det_123",
+      "type": "deterministic",
+      "output": "cropsnh:thaumiumOreBerry",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:goldOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft, TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_124",
+      "type": "deterministic",
+      "output": "cropsnh:voidOreBerry",
+      "parents": [
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:goldOreBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft, TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_125",
+      "type": "deterministic",
+      "output": "cropsnh:thauminiteOreBerry",
+      "parents": [
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:manaBean"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft, ThaumicBases, TinkerConstruct"
+      ]
+    },
+    {
+      "id": "det_126",
+      "type": "deterministic",
+      "output": "cropsnh:andesiteLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:clayLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Botania, Chisel"
+      ]
+    },
+    {
+      "id": "det_127",
+      "type": "deterministic",
+      "output": "cropsnh:dioriteLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:marbleLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Botania, Chisel"
+      ]
+    },
+    {
+      "id": "det_128",
+      "type": "deterministic",
+      "output": "cropsnh:graniteLily",
+      "parents": [
+        "cropsnh:blackGraniteLily",
+        "cropsnh:redGraniteLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Botania, Chisel"
+      ]
+    },
+    {
+      "id": "det_129",
+      "type": "deterministic",
+      "output": "cropsnh:tuffLily",
+      "parents": [
+        "cropsnh:blackGraniteLily",
+        "cropsnh:andesiteLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Botania, Chisel, EtFuturumRequiem"
+      ]
+    },
+    {
+      "id": "det_130",
+      "type": "deterministic",
+      "output": "cropsnh:deepslateLily",
+      "parents": [
+        "cropsnh:tuffLily",
+        "cropsnh:blackGraniteLily"
+      ],
+      "conditions": [
+        "Requires mod(s): Botania, Chisel, EtFuturumRequiem"
+      ]
+    },
+    {
+      "id": "det_131",
+      "type": "deterministic",
+      "output": "cropsnh:basaltLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:inkbloom"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_132",
+      "type": "deterministic",
+      "output": "cropsnh:blackGraniteLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:basaltLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_133",
+      "type": "deterministic",
+      "output": "cropsnh:clayLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:waterLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_134",
+      "type": "deterministic",
+      "output": "cropsnh:endStoneLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:enderbloom"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_135",
+      "type": "deterministic",
+      "output": "cropsnh:marbleLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:oxeyeDaisy"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_136",
+      "type": "deterministic",
+      "output": "cropsnh:netherStoneLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:netherwart"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_137",
+      "type": "deterministic",
+      "output": "cropsnh:redGraniteLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:poppy"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_138",
+      "type": "deterministic",
+      "output": "cropsnh:sandLily",
+      "parents": [
+        "cropsnh:stoneLily",
+        "cropsnh:cactus"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_139",
+      "type": "deterministic",
+      "output": "cropsnh:soulSandLily",
+      "parents": [
+        "cropsnh:netherStoneLily",
+        "cropsnh:sandLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_140",
+      "type": "deterministic",
+      "output": "cropsnh:stoneLily",
+      "parents": [
+        "cropsnh:vine",
+        "cropsnh:pumpkin"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_141",
+      "type": "deterministic",
+      "output": "cropsnh:cinderpearl",
+      "parents": [
+        "cropsnh:emberMoss",
+        "cropsnh:glintWeed"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft, Witchery"
+      ]
+    },
+    {
+      "id": "det_142",
+      "type": "deterministic",
+      "output": "cropsnh:manaBean",
+      "parents": [
+        "cropsnh:cocoa",
+        "cropsnh:cinderpearl",
+        "cropsnh:shimmerleaf"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft"
+      ]
+    },
+    {
+      "id": "det_143",
+      "type": "deterministic",
+      "output": "cropsnh:shimmerleaf",
+      "parents": [
+        "cropsnh:whiteTulip",
+        "cropsnh:redstraw"
+      ],
+      "conditions": [
+        "Requires mod(s): Thaumcraft"
+      ]
+    },
+    {
+      "id": "det_144",
+      "type": "deterministic",
+      "output": "cropsnh:torchberry",
+      "parents": [
+        "cropsnh:glowflower",
+        "cropsnh:bopBerry"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, TwilightForest"
+      ]
+    },
+    {
+      "id": "det_145",
+      "type": "deterministic",
+      "output": "cropsnh:cocoa",
+      "parents": [
+        "cropsnh:melon",
+        "cropsnh:bonsaiJungle"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_146",
+      "type": "deterministic",
+      "output": "cropsnh:melon",
+      "parents": [
+        "cropsnh:pumpkin",
+        "cropsnh:bonsaiJungle"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_147",
+      "type": "deterministic",
+      "output": "cropsnh:pumpkin",
+      "parents": [
+        "cropsnh:carrot",
+        "cropsnh:sugarCane"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_148",
+      "type": "deterministic",
+      "output": "cropsnh:redMushroom",
+      "parents": [
+        "cropsnh:pumpkin",
+        "cropsnh:poppy"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_149",
+      "type": "deterministic",
+      "output": "cropsnh:brownMushroom",
+      "parents": [
+        "cropsnh:cocoa",
+        "cropsnh:redMushroom"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_150",
+      "type": "deterministic",
+      "output": "cropsnh:blueOrchid",
+      "parents": [
+        "cropsnh:poppy",
+        "cropsnh:waterLily"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_151",
+      "type": "deterministic",
+      "output": "cropsnh:azureBluet",
+      "parents": [
+        "cropsnh:poppy",
+        "cropsnh:potato"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_152",
+      "type": "deterministic",
+      "output": "cropsnh:redTulip",
+      "parents": [
+        "cropsnh:poppy",
+        "cropsnh:whiteTulip"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_153",
+      "type": "deterministic",
+      "output": "cropsnh:orangeTulip",
+      "parents": [
+        "cropsnh:redTulip",
+        "cropsnh:dandelion"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_154",
+      "type": "deterministic",
+      "output": "cropsnh:pinkTulip",
+      "parents": [
+        "cropsnh:redTulip",
+        "cropsnh:whiteTulip"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_155",
+      "type": "deterministic",
+      "output": "cropsnh:whiteTulip",
+      "parents": [
+        "cropsnh:pinkTulip",
+        "cropsnh:oxeyeDaisy"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_156",
+      "type": "deterministic",
+      "output": "cropsnh:allium",
+      "parents": [
+        "cropsnh:pinkTulip",
+        "cropsnh:purpleTulip"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_157",
+      "type": "deterministic",
+      "output": "cropsnh:oxeyeDaisy",
+      "parents": [
+        "cropsnh:azureBluet",
+        "cropsnh:dandelion"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_158",
+      "type": "deterministic",
+      "output": "cropsnh:cactus",
+      "parents": [
+        "cropsnh:sugarCane",
+        "cropsnh:potato"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_159",
+      "type": "deterministic",
+      "output": "cropsnh:sugarCane",
+      "parents": [
+        "cropsnh:carrot",
+        "cropsnh:potato"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_160",
+      "type": "deterministic",
+      "output": "cropsnh:netherwart",
+      "parents": [
+        "cropsnh:redMushroom",
+        "cropsnh:brownMushroom"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_161",
+      "type": "deterministic",
+      "output": "cropsnh:vine",
+      "parents": [
+        "cropsnh:pumpkin",
+        "cropsnh:blueOrchid"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_162",
+      "type": "deterministic",
+      "output": "cropsnh:waterLily",
+      "parents": [
+        "cropsnh:vine",
+        "cropsnh:sugarCane"
+      ],
+      "conditions": []
+    },
+    {
+      "id": "det_163",
+      "type": "deterministic",
+      "output": "cropsnh:belladonna",
+      "parents": [
+        "cropsnh:purpleTulip",
+        "cropsnh:huckleberry"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_164",
+      "type": "deterministic",
+      "output": "cropsnh:emberMoss",
+      "parents": [
+        "cropsnh:redTulip",
+        "cropsnh:moss"
+      ],
+      "conditions": [
+        "Requires mod(s): BiomesOPlenty, Witchery"
+      ]
+    },
+    {
+      "id": "det_165",
+      "type": "deterministic",
+      "output": "cropsnh:garlic",
+      "parents": [
+        "cropsnh:onion",
+        "cropsnh:allium"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_166",
+      "type": "deterministic",
+      "output": "cropsnh:glintWeed",
+      "parents": [
+        "cropsnh:vine",
+        "cropsnh:emberMoss"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_167",
+      "type": "deterministic",
+      "output": "cropsnh:mandrake",
+      "parents": [
+        "cropsnh:carrot",
+        "cropsnh:belladonna"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_168",
+      "type": "deterministic",
+      "output": "cropsnh:snowbell",
+      "parents": [
+        "cropsnh:belladonna",
+        "cropsnh:glintWeed"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_169",
+      "type": "deterministic",
+      "output": "cropsnh:spanishMoss",
+      "parents": [
+        "cropsnh:moss",
+        "cropsnh:emberMoss"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_170",
+      "type": "deterministic",
+      "output": "cropsnh:waterArtichoke",
+      "parents": [
+        "cropsnh:waterLily",
+        "cropsnh:hops"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    },
+    {
+      "id": "det_171",
+      "type": "deterministic",
+      "output": "cropsnh:wolfsbane",
+      "parents": [
+        "cropsnh:waterArtichoke",
+        "cropsnh:belladonna"
+      ],
+      "conditions": [
+        "Requires mod(s): Witchery"
+      ]
+    }
+  ],
+  "pools": {
+    "pool_addictive": {
+      "id": "pool_addictive",
+      "name": "Addictive",
+      "members": [
+        "cropsnh:blightberry",
+        "cropsnh:coffee",
+        "cropsnh:dayflower",
+        "cropsnh:duskberry",
+        "cropsnh:eggPlant",
+        "cropsnh:flax",
+        "cropsnh:hemp",
+        "cropsnh:skyberry",
+        "cropsnh:spidernip",
+        "cropsnh:stingberry"
+      ]
+    },
+    "pool_alien": {
+      "id": "pool_alien",
+      "name": "Alien",
+      "members": [
+        "cropsnh:endStoneLily",
+        "cropsnh:enderbloom"
+      ]
+    },
+    "pool_alloy": {
+      "id": "pool_alloy",
+      "name": "Alloy",
+      "members": [
+        "cropsnh:galvania",
+        "cropsnh:nickelback"
+      ]
+    },
+    "pool_bad": {
+      "id": "pool_bad",
+      "name": "Bad",
+      "members": [
+        "cropsnh:blightberry",
+        "cropsnh:duskberry",
+        "cropsnh:emberMoss",
+        "cropsnh:eyebulb",
+        "cropsnh:goldfish",
+        "cropsnh:ivy",
+        "cropsnh:lazulia",
+        "cropsnh:mandrake",
+        "cropsnh:skyberry",
+        "cropsnh:stingberry",
+        "cropsnh:thiosulfine",
+        "cropsnh:thornvine"
+      ]
+    },
+    "pool_bean": {
+      "id": "pool_bean",
+      "name": "Bean",
+      "members": [
+        "cropsnh:coffee",
+        "cropsnh:manaBean"
+      ]
+    },
+    "pool_berry": {
+      "id": "pool_berry",
+      "name": "Berry",
+      "members": [
+        "cropsnh:bopBerry",
+        "cropsnh:blackberry",
+        "cropsnh:blightberry",
+        "cropsnh:blueberry",
+        "cropsnh:duskberry",
+        "cropsnh:huckleberry",
+        "cropsnh:maloberry",
+        "cropsnh:manaBean",
+        "cropsnh:raspberry",
+        "cropsnh:skyberry",
+        "cropsnh:stingberry",
+        "cropsnh:strawberry",
+        "cropsnh:torchberry"
+      ]
+    },
+    "pool_black": {
+      "id": "pool_black",
+      "name": "Black",
+      "members": [
+        "cropsnh:basaltLily",
+        "cropsnh:blackGraniteLily",
+        "cropsnh:blackberry",
+        "cropsnh:deepslateLily",
+        "cropsnh:inkbloom",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_blaze": {
+      "id": "pool_blaze",
+      "name": "Blaze",
+      "members": [
+        "cropsnh:blazereed",
+        "cropsnh:cinderpearl"
+      ]
+    },
+    "pool_blue": {
+      "id": "pool_blue",
+      "name": "Blue",
+      "members": [
+        "cropsnh:blueOrchid",
+        "cropsnh:blueberry",
+        "cropsnh:cobaltOreBerry",
+        "cropsnh:dayflower",
+        "cropsnh:indigo",
+        "cropsnh:lazulia",
+        "cropsnh:skyberry",
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:waterArtichoke",
+        "cropsnh:waterLily"
+      ]
+    },
+    "pool_bonsai": {
+      "id": "pool_bonsai",
+      "name": "Bonsai",
+      "members": [
+        "cropsnh:bonsaiAcacia",
+        "cropsnh:bonsaiBirch",
+        "cropsnh:bonsaiDarkOak",
+        "cropsnh:bonsaiJungle",
+        "cropsnh:bonsaiOak",
+        "cropsnh:bonsaiRubber",
+        "cropsnh:bonsaiSpruce"
+      ]
+    },
+    "pool_bouncy": {
+      "id": "pool_bouncy",
+      "name": "Bouncy",
+      "members": [
+        "cropsnh:slimeplant",
+        "cropsnh:bonsaiSlimy"
+      ]
+    },
+    "pool_brown": {
+      "id": "pool_brown",
+      "name": "Brown",
+      "members": [
+        "cropsnh:brownMushroom",
+        "cropsnh:cocoa",
+        "cropsnh:onion"
+      ]
+    },
+    "pool_bush": {
+      "id": "pool_bush",
+      "name": "Bush",
+      "members": [
+        "cropsnh:coppon",
+        "cropsnh:galvania",
+        "cropsnh:pyrolusium",
+        "cropsnh:slimeplant",
+        "cropsnh:tine"
+      ]
+    },
+    "pool_cactus": {
+      "id": "pool_cactus",
+      "name": "Cactus",
+      "members": [
+        "cropsnh:cactus",
+        "cropsnh:saguaroCactus",
+        "cropsnh:sandLily"
+      ]
+    },
+    "pool_carrots": {
+      "id": "pool_carrots",
+      "name": "Carrots",
+      "members": [
+        "cropsnh:carrot",
+        "cropsnh:turnip",
+        "cropsnh:wildCarrot"
+      ]
+    },
+    "pool_chicken": {
+      "id": "pool_chicken",
+      "name": "Chicken",
+      "members": [
+        "cropsnh:eggPlant",
+        "cropsnh:meatrose"
+      ]
+    },
+    "pool_climbable": {
+      "id": "pool_climbable",
+      "name": "Climbable",
+      "members": [
+        "cropsnh:emberMoss",
+        "cropsnh:floweringVine",
+        "cropsnh:grape",
+        "cropsnh:ivy",
+        "cropsnh:moss",
+        "cropsnh:spanishMoss",
+        "cropsnh:thornvine",
+        "cropsnh:vine"
+      ]
+    },
+    "pool_coal": {
+      "id": "pool_coal",
+      "name": "Coal",
+      "members": [
+        "cropsnh:creeperweed",
+        "cropsnh:diareed",
+        "cropsnh:withereed"
+      ]
+    },
+    "pool_copper": {
+      "id": "pool_copper",
+      "name": "Copper",
+      "members": [
+        "cropsnh:copperOreBerry",
+        "cropsnh:coppon",
+        "cropsnh:malaxia"
+      ]
+    },
+    "pool_cotton": {
+      "id": "pool_cotton",
+      "name": "Cotton",
+      "members": [
+        "cropsnh:coppon",
+        "cropsnh:cotton"
+      ]
+    },
+    "pool_cow": {
+      "id": "pool_cow",
+      "name": "Cow",
+      "members": [
+        "cropsnh:corium",
+        "cropsnh:meatrose",
+        "cropsnh:milkWart"
+      ]
+    },
+    "pool_crystal": {
+      "id": "pool_crystal",
+      "name": "Crystal",
+      "members": [
+        "cropsnh:bobsYerUncleRanks",
+        "cropsnh:diareed",
+        "cropsnh:evilOre",
+        "cropsnh:glowheat",
+        "cropsnh:lazulia",
+        "cropsnh:rubyne",
+        "cropsnh:sapphirum"
+      ]
+    },
+    "pool_danger": {
+      "id": "pool_danger",
+      "name": "Danger",
+      "members": [
+        "cropsnh:aluminiumOreBerry",
+        "cropsnh:arditeOreBerry",
+        "cropsnh:cactus",
+        "cropsnh:cobaltOreBerry",
+        "cropsnh:copperOreBerry",
+        "cropsnh:essenceOreBerry",
+        "cropsnh:goldOreBerry",
+        "cropsnh:ironOreBerry",
+        "cropsnh:knightmetalOreBerry",
+        "cropsnh:necrobloom",
+        "cropsnh:saguaroCactus",
+        "cropsnh:stingberry",
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:thornvine",
+        "cropsnh:tinOreBerry",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_dark": {
+      "id": "pool_dark",
+      "name": "Dark",
+      "members": [
+        "cropsnh:basaltLily",
+        "cropsnh:blackGraniteLily",
+        "cropsnh:bonsaiDarkOak",
+        "cropsnh:deepslateLily",
+        "cropsnh:tuffLily"
+      ]
+    },
+    "pool_dense": {
+      "id": "pool_dense",
+      "name": "Dense",
+      "members": [
+        "cropsnh:auronia",
+        "cropsnh:goldOreBerry",
+        "cropsnh:plumbilia",
+        "cropsnh:plumbshade"
+      ]
+    },
+    "pool_ender": {
+      "id": "pool_ender",
+      "name": "Ender",
+      "members": [
+        "cropsnh:endStoneLily",
+        "cropsnh:enderbloom"
+      ]
+    },
+    "pool_evil": {
+      "id": "pool_evil",
+      "name": "Evil",
+      "members": [
+        "cropsnh:eyebulb",
+        "cropsnh:netherStoneLily",
+        "cropsnh:soulSandLily"
+      ]
+    },
+    "pool_fire": {
+      "id": "pool_fire",
+      "name": "Fire",
+      "members": [
+        "cropsnh:blazereed",
+        "cropsnh:chilly",
+        "cropsnh:creeperweed",
+        "cropsnh:diareed",
+        "cropsnh:emberMoss",
+        "cropsnh:evilOre",
+        "cropsnh:graniteLily",
+        "cropsnh:nickelback",
+        "cropsnh:redGraniteLily",
+        "cropsnh:withereed"
+      ]
+    },
+    "pool_fish": {
+      "id": "pool_fish",
+      "name": "Fish",
+      "members": [
+        "cropsnh:goldfish",
+        "cropsnh:meatrose"
+      ]
+    },
+    "pool_flower": {
+      "id": "pool_flower",
+      "name": "Flower",
+      "members": [
+        "cropsnh:allium",
+        "cropsnh:azureBluet",
+        "cropsnh:belladonna",
+        "cropsnh:blueOrchid",
+        "cropsnh:dandelion",
+        "cropsnh:dayflower",
+        "cropsnh:eggPlant",
+        "cropsnh:enderbloom",
+        "cropsnh:fertilia",
+        "cropsnh:floweringVine",
+        "cropsnh:glintWeed",
+        "cropsnh:indigo",
+        "cropsnh:inkbloom",
+        "cropsnh:ivy",
+        "cropsnh:mandrake",
+        "cropsnh:meatrose",
+        "cropsnh:necrobloom",
+        "cropsnh:orangeTulip",
+        "cropsnh:oxeyeDaisy",
+        "cropsnh:pinkTulip",
+        "cropsnh:poppy",
+        "cropsnh:purpleTulip",
+        "cropsnh:redTulip",
+        "cropsnh:snowbell",
+        "cropsnh:spidernip",
+        "cropsnh:thiosulfine",
+        "cropsnh:waterArtichoke",
+        "cropsnh:whiteTulip",
+        "cropsnh:wolfsbane"
+      ]
+    },
+    "pool_food": {
+      "id": "pool_food",
+      "name": "Food",
+      "members": [
+        "cropsnh:barley",
+        "cropsnh:bopBerry",
+        "cropsnh:blackberry",
+        "cropsnh:blueGlowshroom",
+        "cropsnh:blueberry",
+        "cropsnh:brownMushroom",
+        "cropsnh:canola",
+        "cropsnh:carrot",
+        "cropsnh:chilly",
+        "cropsnh:cocoa",
+        "cropsnh:corpseplant",
+        "cropsnh:cucumber",
+        "cropsnh:eggPlant",
+        "cropsnh:garlic",
+        "cropsnh:glowshroom",
+        "cropsnh:goldfish",
+        "cropsnh:grape",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:huckleberry",
+        "cropsnh:lemon",
+        "cropsnh:maloberry",
+        "cropsnh:meatrose",
+        "cropsnh:melon",
+        "cropsnh:milkWart",
+        "cropsnh:bonsaiOak",
+        "cropsnh:onion",
+        "cropsnh:potato",
+        "cropsnh:purpleGlowshroom",
+        "cropsnh:raspberry",
+        "cropsnh:redMushroom",
+        "cropsnh:saguaroCactus",
+        "cropsnh:strawberry",
+        "cropsnh:sugarBeet",
+        "cropsnh:sugarCane",
+        "cropsnh:tea",
+        "cropsnh:tomato",
+        "cropsnh:turnip",
+        "cropsnh:wheat",
+        "cropsnh:wildCarrot"
+      ]
+    },
+    "pool_gold": {
+      "id": "pool_gold",
+      "name": "Gold",
+      "members": [
+        "cropsnh:auronia",
+        "cropsnh:goldOreBerry"
+      ]
+    },
+    "pool_gray": {
+      "id": "pool_gray",
+      "name": "Gray",
+      "members": [
+        "cropsnh:andesiteLily",
+        "cropsnh:clayLily",
+        "cropsnh:duskberry",
+        "cropsnh:ferrofern",
+        "cropsnh:ironOreBerry",
+        "cropsnh:knightmetalOreBerry",
+        "cropsnh:saltyRoot",
+        "cropsnh:stoneLily",
+        "cropsnh:tuffLily"
+      ]
+    },
+    "pool_green": {
+      "id": "pool_green",
+      "name": "Green",
+      "members": [
+        "cropsnh:bamboo",
+        "cropsnh:barley",
+        "cropsnh:blightberry",
+        "cropsnh:cactus",
+        "cropsnh:cucumber",
+        "cropsnh:essenceOreBerry",
+        "cropsnh:floweringVine",
+        "cropsnh:glowshroom",
+        "cropsnh:hemp",
+        "cropsnh:hops",
+        "cropsnh:ivy",
+        "cropsnh:knightmetalOreBerry",
+        "cropsnh:melon",
+        "cropsnh:moss",
+        "cropsnh:saguaroCactus",
+        "cropsnh:spanishMoss",
+        "cropsnh:stickyCane",
+        "cropsnh:stingberry",
+        "cropsnh:sugarCane",
+        "cropsnh:tea",
+        "cropsnh:vine",
+        "cropsnh:waterLily"
+      ]
+    },
+    "pool_healing": {
+      "id": "pool_healing",
+      "name": "Healing",
+      "members": [
+        "cropsnh:fertilia",
+        "cropsnh:garlic",
+        "cropsnh:tearstalks"
+      ]
+    },
+    "pool_ingredient": {
+      "id": "pool_ingredient",
+      "name": "Ingredient",
+      "members": [
+        "cropsnh:belladonna",
+        "cropsnh:bopBerry",
+        "cropsnh:blueGlowshroom",
+        "cropsnh:coffee",
+        "cropsnh:emberMoss",
+        "cropsnh:garlic",
+        "cropsnh:glowshroom",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:hops",
+        "cropsnh:indigo",
+        "cropsnh:mandrake",
+        "cropsnh:netherwart",
+        "cropsnh:purpleGlowshroom",
+        "cropsnh:snowbell",
+        "cropsnh:spidernip",
+        "cropsnh:sugarBeet",
+        "cropsnh:tea",
+        "cropsnh:tearstalks",
+        "cropsnh:waterArtichoke",
+        "cropsnh:wolfsbane"
+      ]
+    },
+    "pool_iron": {
+      "id": "pool_iron",
+      "name": "Iron",
+      "members": [
+        "cropsnh:ferrofern",
+        "cropsnh:ironOreBerry",
+        "cropsnh:steeleafranks"
+      ]
+    },
+    "pool_lead": {
+      "id": "pool_lead",
+      "name": "Lead",
+      "members": [
+        "cropsnh:plumbilia",
+        "cropsnh:plumbshade"
+      ]
+    },
+    "pool_leafy": {
+      "id": "pool_leafy",
+      "name": "Leafy",
+      "members": [
+        "cropsnh:bonsaiAcacia",
+        "cropsnh:bonsaiBirch",
+        "cropsnh:bonsaiDarkOak",
+        "cropsnh:bonsaiJungle",
+        "cropsnh:lemon",
+        "cropsnh:bonsaiOak",
+        "cropsnh:bonsaiRubber",
+        "cropsnh:bonsaiSpruce"
+      ]
+    },
+    "pool_leaves": {
+      "id": "pool_leaves",
+      "name": "Leaves",
+      "members": [
+        "cropsnh:auronia",
+        "cropsnh:cassitine",
+        "cropsnh:coffee",
+        "cropsnh:ferrofern",
+        "cropsnh:huckleberry",
+        "cropsnh:malaxia",
+        "cropsnh:plumbshade",
+        "cropsnh:silviscus"
+      ]
+    },
+    "pool_light": {
+      "id": "pool_light",
+      "name": "Light",
+      "members": [
+        "cropsnh:blueGlowshroom",
+        "cropsnh:glowflower",
+        "cropsnh:glowheat",
+        "cropsnh:glowingCoral",
+        "cropsnh:glowshroom",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:purpleGlowshroom",
+        "cropsnh:torchberry"
+      ]
+    },
+    "pool_magic": {
+      "id": "pool_magic",
+      "name": "Magic",
+      "members": [
+        "cropsnh:cinderpearl",
+        "cropsnh:glintWeed",
+        "cropsnh:manaBean",
+        "cropsnh:mandrake",
+        "cropsnh:shimmerleaf",
+        "cropsnh:spanishMoss",
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_metal": {
+      "id": "pool_metal",
+      "name": "Metal",
+      "members": [
+        "cropsnh:aluminiumOreBerry",
+        "cropsnh:andesiteLily",
+        "cropsnh:arditeOreBerry",
+        "cropsnh:argentia",
+        "cropsnh:auronia",
+        "cropsnh:cassitine",
+        "cropsnh:cobaltOreBerry",
+        "cropsnh:copperOreBerry",
+        "cropsnh:coppon",
+        "cropsnh:ferrofern",
+        "cropsnh:galvania",
+        "cropsnh:goldOreBerry",
+        "cropsnh:ironOreBerry",
+        "cropsnh:knightmetalOreBerry",
+        "cropsnh:malaxia",
+        "cropsnh:nickelback",
+        "cropsnh:plumbilia",
+        "cropsnh:plumbshade",
+        "cropsnh:pyrolusium",
+        "cropsnh:sapphirum",
+        "cropsnh:silviscus",
+        "cropsnh:steeleafranks",
+        "cropsnh:stoneLily",
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:tinOreBerry",
+        "cropsnh:tine",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_milk": {
+      "id": "pool_milk",
+      "name": "Milk",
+      "members": [
+        "cropsnh:corium",
+        "cropsnh:milkWart"
+      ]
+    },
+    "pool_mushroom": {
+      "id": "pool_mushroom",
+      "name": "Mushroom",
+      "members": [
+        "cropsnh:blueGlowshroom",
+        "cropsnh:brownMushroom",
+        "cropsnh:glowshroom",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:purpleGlowshroom",
+        "cropsnh:redMushroom"
+      ]
+    },
+    "pool_nether": {
+      "id": "pool_nether",
+      "name": "Nether",
+      "members": [
+        "cropsnh:blazereed",
+        "cropsnh:blightberry",
+        "cropsnh:blueGlowshroom",
+        "cropsnh:cinderpearl",
+        "cropsnh:duskberry",
+        "cropsnh:evilOre",
+        "cropsnh:eyebulb",
+        "cropsnh:glowflower",
+        "cropsnh:glowshroom",
+        "cropsnh:goldfish",
+        "cropsnh:greenGlowshroom",
+        "cropsnh:netherStoneLily",
+        "cropsnh:netherwart",
+        "cropsnh:purpleGlowshroom",
+        "cropsnh:skyberry",
+        "cropsnh:soulSandLily",
+        "cropsnh:stingberry",
+        "cropsnh:tearstalks",
+        "cropsnh:thornvine"
+      ]
+    },
+    "pool_oil": {
+      "id": "pool_oil",
+      "name": "Oil",
+      "members": [
+        "cropsnh:canola",
+        "cropsnh:soulSandLily"
+      ]
+    },
+    "pool_orange": {
+      "id": "pool_orange",
+      "name": "Orange",
+      "members": [
+        "cropsnh:arditeOreBerry",
+        "cropsnh:carrot",
+        "cropsnh:copperOreBerry",
+        "cropsnh:glintWeed",
+        "cropsnh:hemp",
+        "cropsnh:malaxia",
+        "cropsnh:orangeTulip",
+        "cropsnh:pumpkin"
+      ]
+    },
+    "pool_oreberry": {
+      "id": "pool_oreberry",
+      "name": "OreBerry",
+      "members": [
+        "cropsnh:aluminiumOreBerry",
+        "cropsnh:arditeOreBerry",
+        "cropsnh:cobaltOreBerry",
+        "cropsnh:copperOreBerry",
+        "cropsnh:essenceOreBerry",
+        "cropsnh:goldOreBerry",
+        "cropsnh:ironOreBerry",
+        "cropsnh:knightmetalOreBerry",
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:tinOreBerry",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_pointed": {
+      "id": "pool_pointed",
+      "name": "Pointed",
+      "members": [
+        "cropsnh:bamboo",
+        "cropsnh:ivy"
+      ]
+    },
+    "pool_poison": {
+      "id": "pool_poison",
+      "name": "Poison",
+      "members": [
+        "cropsnh:ivy",
+        "cropsnh:necrobloom"
+      ]
+    },
+    "pool_purple": {
+      "id": "pool_purple",
+      "name": "Purple",
+      "members": [
+        "cropsnh:allium",
+        "cropsnh:belladonna",
+        "cropsnh:grape",
+        "cropsnh:huckleberry",
+        "cropsnh:necrobloom",
+        "cropsnh:purpleTulip",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:turnip",
+        "cropsnh:wolfsbane"
+      ]
+    },
+    "pool_red": {
+      "id": "pool_red",
+      "name": "Red",
+      "members": [
+        "cropsnh:bopBerry",
+        "cropsnh:chilly",
+        "cropsnh:graniteLily",
+        "cropsnh:netherwart",
+        "cropsnh:pinkTulip",
+        "cropsnh:poppy",
+        "cropsnh:raspberry",
+        "cropsnh:redGraniteLily",
+        "cropsnh:redMushroom",
+        "cropsnh:redTulip",
+        "cropsnh:redstraw",
+        "cropsnh:rubyne",
+        "cropsnh:strawberry",
+        "cropsnh:tomato"
+      ]
+    },
+    "pool_reed": {
+      "id": "pool_reed",
+      "name": "Reed",
+      "members": [
+        "cropsnh:blazereed",
+        "cropsnh:diareed",
+        "cropsnh:plumbilia",
+        "cropsnh:stickyCane",
+        "cropsnh:sugarCane",
+        "cropsnh:tearstalks",
+        "cropsnh:withereed"
+      ]
+    },
+    "pool_root": {
+      "id": "pool_root",
+      "name": "Root",
+      "members": [
+        "cropsnh:allium",
+        "cropsnh:carrot",
+        "cropsnh:garlic",
+        "cropsnh:onion",
+        "cropsnh:potato",
+        "cropsnh:saltyRoot",
+        "cropsnh:sugarBeet"
+      ]
+    },
+    "pool_rose": {
+      "id": "pool_rose",
+      "name": "Rose",
+      "members": [
+        "cropsnh:inkbloom",
+        "cropsnh:meatrose",
+        "cropsnh:poppy"
+      ]
+    },
+    "pool_rotten": {
+      "id": "pool_rotten",
+      "name": "Rotten",
+      "members": [
+        "cropsnh:corpseplant",
+        "cropsnh:withereed",
+        "cropsnh:zomplant"
+      ]
+    },
+    "pool_saltpeter": {
+      "id": "pool_saltpeter",
+      "name": "Saltpeter",
+      "members": [
+        "cropsnh:creeperweed",
+        "cropsnh:saltyRoot"
+      ]
+    },
+    "pool_shimmer": {
+      "id": "pool_shimmer",
+      "name": "Shimmer",
+      "members": [
+        "cropsnh:shimmerleaf",
+        "cropsnh:torchberry"
+      ]
+    },
+    "pool_shiny": {
+      "id": "pool_shiny",
+      "name": "Shiny",
+      "members": [
+        "cropsnh:argentia",
+        "cropsnh:bobsYerUncleRanks",
+        "cropsnh:cassitine",
+        "cropsnh:copperOreBerry",
+        "cropsnh:coppon",
+        "cropsnh:diareed",
+        "cropsnh:dioriteLily",
+        "cropsnh:enderbloom",
+        "cropsnh:glowflower",
+        "cropsnh:glowheat",
+        "cropsnh:glowingCoral",
+        "cropsnh:lazulia",
+        "cropsnh:marbleLily",
+        "cropsnh:rubyne",
+        "cropsnh:sapphirum",
+        "cropsnh:tinOreBerry",
+        "cropsnh:tine"
+      ]
+    },
+    "pool_silk": {
+      "id": "pool_silk",
+      "name": "Silk",
+      "members": [
+        "cropsnh:corium",
+        "cropsnh:flax",
+        "cropsnh:hemp",
+        "cropsnh:spidernip"
+      ]
+    },
+    "pool_silver": {
+      "id": "pool_silver",
+      "name": "Silver",
+      "members": [
+        "cropsnh:argentia",
+        "cropsnh:shimmerleaf",
+        "cropsnh:silviscus"
+      ]
+    },
+    "pool_slime": {
+      "id": "pool_slime",
+      "name": "Slime",
+      "members": [
+        "cropsnh:slimeplant",
+        "cropsnh:bonsaiSlimy"
+      ]
+    },
+    "pool_soulsand": {
+      "id": "pool_soulsand",
+      "name": "Soulsand",
+      "members": [
+        "cropsnh:netherwart",
+        "cropsnh:soulSandLily"
+      ]
+    },
+    "pool_stem": {
+      "id": "pool_stem",
+      "name": "Stem",
+      "members": [
+        "cropsnh:bamboo",
+        "cropsnh:cocoa",
+        "cropsnh:hemp",
+        "cropsnh:melon",
+        "cropsnh:papyrus",
+        "cropsnh:pumpkin",
+        "cropsnh:stickyCane",
+        "cropsnh:sugarCane"
+      ]
+    },
+    "pool_sticky": {
+      "id": "pool_sticky",
+      "name": "Sticky",
+      "members": [
+        "cropsnh:bonsaiRubber",
+        "cropsnh:slimeplant",
+        "cropsnh:stickyCane"
+      ]
+    },
+    "pool_stone": {
+      "id": "pool_stone",
+      "name": "Stone",
+      "members": [
+        "cropsnh:andesiteLily",
+        "cropsnh:basaltLily",
+        "cropsnh:blackGraniteLily",
+        "cropsnh:clayLily",
+        "cropsnh:deepslateLily",
+        "cropsnh:dioriteLily",
+        "cropsnh:endStoneLily",
+        "cropsnh:graniteLily",
+        "cropsnh:marbleLily",
+        "cropsnh:netherStoneLily",
+        "cropsnh:redGraniteLily",
+        "cropsnh:redstraw",
+        "cropsnh:sandLily",
+        "cropsnh:soulSandLily",
+        "cropsnh:stoneLily",
+        "cropsnh:tuffLily"
+      ]
+    },
+    "pool_sulfur": {
+      "id": "pool_sulfur",
+      "name": "Sulfur",
+      "members": [
+        "cropsnh:blazereed",
+        "cropsnh:creeperweed",
+        "cropsnh:thiosulfine",
+        "cropsnh:withereed"
+      ]
+    },
+    "pool_tendrilly": {
+      "id": "pool_tendrilly",
+      "name": "Tendrilly",
+      "members": [
+        "cropsnh:bobsYerUncleRanks",
+        "cropsnh:corium",
+        "cropsnh:corpseplant",
+        "cropsnh:creeperweed",
+        "cropsnh:cucumber",
+        "cropsnh:flax",
+        "cropsnh:floweringVine",
+        "cropsnh:grape",
+        "cropsnh:ivy",
+        "cropsnh:liveroot",
+        "cropsnh:steeleafranks",
+        "cropsnh:tomato",
+        "cropsnh:vine"
+      ]
+    },
+    "pool_tin": {
+      "id": "pool_tin",
+      "name": "Tin",
+      "members": [
+        "cropsnh:cassitine",
+        "cropsnh:tinOreBerry",
+        "cropsnh:tine"
+      ]
+    },
+    "pool_toxic": {
+      "id": "pool_toxic",
+      "name": "Toxic",
+      "members": [
+        "cropsnh:belladonna",
+        "cropsnh:blightberry",
+        "cropsnh:corpseplant",
+        "cropsnh:duskberry",
+        "cropsnh:mandrake",
+        "cropsnh:shimmerleaf",
+        "cropsnh:skyberry",
+        "cropsnh:snowbell",
+        "cropsnh:spidernip",
+        "cropsnh:stingberry",
+        "cropsnh:wolfsbane"
+      ]
+    },
+    "pool_tree": {
+      "id": "pool_tree",
+      "name": "Tree",
+      "members": [
+        "cropsnh:bonsaiAcacia",
+        "cropsnh:bonsaiBirch",
+        "cropsnh:bonsaiDarkOak",
+        "cropsnh:bonsaiJungle",
+        "cropsnh:lemon",
+        "cropsnh:bonsaiOak",
+        "cropsnh:bonsaiRubber",
+        "cropsnh:bonsaiSpruce"
+      ]
+    },
+    "pool_tulip": {
+      "id": "pool_tulip",
+      "name": "Tulip",
+      "members": [
+        "cropsnh:necrobloom",
+        "cropsnh:orangeTulip",
+        "cropsnh:pinkTulip",
+        "cropsnh:purpleTulip",
+        "cropsnh:redTulip",
+        "cropsnh:whiteTulip"
+      ]
+    },
+    "pool_undead": {
+      "id": "pool_undead",
+      "name": "Undead",
+      "members": [
+        "cropsnh:corpseplant",
+        "cropsnh:essenceOreBerry",
+        "cropsnh:withereed",
+        "cropsnh:zomplant"
+      ]
+    },
+    "pool_void": {
+      "id": "pool_void",
+      "name": "Void",
+      "members": [
+        "cropsnh:thauminiteOreBerry",
+        "cropsnh:thaumiumOreBerry",
+        "cropsnh:voidOreBerry"
+      ]
+    },
+    "pool_water": {
+      "id": "pool_water",
+      "name": "Water",
+      "members": [
+        "cropsnh:clayLily",
+        "cropsnh:glowingCoral",
+        "cropsnh:goldfish",
+        "cropsnh:waterArtichoke",
+        "cropsnh:waterLily"
+      ]
+    },
+    "pool_wheat": {
+      "id": "pool_wheat",
+      "name": "Wheat",
+      "members": [
+        "cropsnh:barley",
+        "cropsnh:glowheat",
+        "cropsnh:hops",
+        "cropsnh:redstraw",
+        "cropsnh:wheat"
+      ]
+    },
+    "pool_white": {
+      "id": "pool_white",
+      "name": "White",
+      "members": [
+        "cropsnh:azureBluet",
+        "cropsnh:cotton",
+        "cropsnh:dioriteLily",
+        "cropsnh:marbleLily",
+        "cropsnh:oxeyeDaisy",
+        "cropsnh:papyrus",
+        "cropsnh:snowbell",
+        "cropsnh:sugarBeet",
+        "cropsnh:tinOreBerry",
+        "cropsnh:whiteTulip",
+        "cropsnh:wildCarrot"
+      ]
+    },
+    "pool_wood": {
+      "id": "pool_wood",
+      "name": "Wood",
+      "members": [
+        "cropsnh:bonsaiAcacia",
+        "cropsnh:bonsaiBirch",
+        "cropsnh:bonsaiDarkOak",
+        "cropsnh:bonsaiJungle",
+        "cropsnh:liveroot",
+        "cropsnh:bonsaiOak",
+        "cropsnh:bonsaiRubber",
+        "cropsnh:bonsaiSpruce"
+      ]
+    },
+    "pool_yellow": {
+      "id": "pool_yellow",
+      "name": "Yellow",
+      "members": [
+        "cropsnh:canola",
+        "cropsnh:dandelion",
+        "cropsnh:endStoneLily",
+        "cropsnh:goldOreBerry",
+        "cropsnh:lemon",
+        "cropsnh:maloberry",
+        "cropsnh:potato",
+        "cropsnh:sandLily",
+        "cropsnh:thiosulfine",
+        "cropsnh:wheat"
+      ]
+    },
+    "pool_zombie": {
+      "id": "pool_zombie",
+      "name": "Zombie",
+      "members": [
+        "cropsnh:corpseplant",
+        "cropsnh:zomplant"
+      ]
+    }
+  }
+}
