@@ -56,9 +56,6 @@
     font-size:22px;font-weight:600;margin:0;
     color:var(--ink);
   }
-  header .tagline{
-    font-size:13px;color:var(--ink-dim);margin:0;max-width:36em;line-height:1.4;
-  }
 
   .controls{
     display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;
@@ -216,7 +213,6 @@
 <div id="app">
   <header>
     <h1>CropsNH breeding paths</h1>
-    <p class="tagline">NEI dump data, not your save. First visit loads demo seeds; add yours.</p>
   </header>
 
   <div class="controls">
@@ -244,7 +240,7 @@
         <span class="have-empty">No seeds yet.</span>
       </div>
       <p id="starter-caveat" class="starter-caveat" hidden>
-        Default starting inventory: wheat, potato, carrot, rice, soybean. Clear and add yours.
+        Default starting inventory is wheat, potato, carrot, rice, and soybean. Clear and add yours.
       </p>
       <div class="btn-row">
         <button id="clear-have-btn" type="button" class="btn-muted">Clear all</button>
@@ -1048,7 +1044,7 @@ function updateOddsSummary(poolOdds, rootId){
     <div class="odds-row">
       <div><strong>${escapeHtml(row.poolName)}</strong> (last step to ${escapeHtml(targetName)})</div>
       <div class="odds-detail">Cross any 2 of: ${escapeHtml(row.crosserNames.join(', '))}</div>
-      <div class="odds-detail" style="margin-top:6px">Outcomes:</div>
+      <div class="odds-detail" style="margin-top:6px">Outcomes</div>
       ${poolOutcomesListHtml(row.outcomeNames, targetName)}
     </div>`).join('');
 }
@@ -1092,9 +1088,9 @@ function showInfo(data){
   } else if(data.kind === 'pool'){
     const members = data.members || [];
     info.innerHTML = `<h3>${escapeHtml(data.label)}</h3>
-      <p>Cross any two pool members:</p>
+      <p>Cross any two pool members.</p>
       ${poolOutcomesListHtml(members, data.targetName)}
-      <p class="odds-detail">Using: ${escapeHtml((data.crosserNames || []).join(', ') || 'none')}</p>`;
+      <p class="odds-detail">Using ${escapeHtml((data.crosserNames || []).join(', ') || 'none')}</p>`;
   } else {
     info.innerHTML = '<div class="empty">Click a recipe or pool node.</div>';
   }
@@ -1336,7 +1332,7 @@ function updateDataVersion(meta, fromFallback){
     return;
   }
   const built = meta.generatedAt ? `, built ${meta.generatedAt}` : '';
-  el.textContent = `Data version: ${meta.dataVersion}${built}.`;
+  el.textContent = `Data version ${meta.dataVersion}${built}.`;
 }
 
 function init(graph, fromFallback){
