@@ -1,0 +1,10 @@
+ID,Name,Unlocalised Name,Flavour Text,Unlocalized Flavour Text,Creator,Color 1,Color 2,Seed Shape,Render Shape,Soil Type,Tier,Min Seed Bed Tier,Liked Biomes,Growth Duration,Breeding Threshold,Crossing Threshold,Starts Spreading Weeds If Growth Above,Growth Requirements,Drop Count Multiplier,Drop Table
+cropsnh:carrot,Carrot,crop.cropsnh.carrot,A humble root.,flavour.cropsnh.carrot,Sample Data,#E07A1F,#3D8B37,Default,Default,Farmland,1,1,Any,6,8,12,20,,1,carrot_item
+cropsnh:potato,Potato,crop.cropsnh.potato,Starchy and reliable.,flavour.cropsnh.potato,Sample Data,#C9A24B,#3D8B37,Default,Default,Farmland,1,1,Any,6,8,12,20,,1,potato_item
+cropsnh:wheat,Wheat,crop.cropsnh.wheat,Bread basics.,flavour.cropsnh.wheat,Sample Data,#D9C76A,#3D8B37,Default,Default,Farmland,1,1,Any,6,8,12,20,,1,wheat_item
+cropsnh:rice,Rice,crop.cropsnh.rice,Needs wet feet.,flavour.cropsnh.rice,Sample Data,#EDEBD3,#3D8B37,Default,Default,Farmland,1,1,Swamp,6,8,12,20,,1,rice_item
+cropsnh:soybean,Soybean,crop.cropsnh.soybean,Protein-rich pulse.,flavour.cropsnh.soybean,Sample Data,#9FBF60,#3D8B37,Default,Default,Farmland,1,1,Any,6,8,12,20,,1,soybean_item
+cropsnh:sweetcorn,Sweetcorn,crop.cropsnh.sweetcorn,A tier-two hybrid.,flavour.cropsnh.sweetcorn,Sample Data,#F2C12E,#2F6B2F,Default,Default,Farmland,2,1,Any,8,10,14,20,,1,sweetcorn_item
+cropsnh:hops,Hops,crop.cropsnh.hops,Bitter and climbing.,flavour.cropsnh.hops,Sample Data,#8FA644,#2F6B2F,Default,Default,Farmland,3,2,Plains,10,12,16,18,Min light level 9,1,hops_item
+cropsnh:grapes,Grapes,crop.cropsnh.grapes,Pool-only varietal.,flavour.cropsnh.grapes,Sample Data,#6B3FA0,#2F6B2F,Default,Default,Farmland,3,2,Plains,10,12,16,18,,1,grapes_item
+cropsnh:coffee,Coffee,crop.cropsnh.coffee,The end goal.,flavour.cropsnh.coffee,Sample Data,#4A2E1F,#2F6B2F,Default,Default,Farmland,4,3,Jungle,14,16,20,16,Requires biome: Jungle,1,coffee_item

@@ -1,0 +1,4 @@
+output,parent1,parent2,parent3,parent4,conditions
+Sweetcorn,Carrot,Potato,,,Requires full sunlight
+Hops,Sweetcorn,Rice,,,Min light level 9
+Coffee,Grapes,Hops,,,Requires biome: Jungle

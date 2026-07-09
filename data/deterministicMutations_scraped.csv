@@ -1,0 +1,173 @@
+output,parent1,parent2,parent3,parent4,conditions
+BonsaiOak,Wheat,BrownMushroom,,
+BonsaiBirch,BonsaiOak,SugarCane,,
+BonsaiSpruce,BonsaiOak,Pumpkin,,
+BonsaiDarkOak,BonsaiSpruce,BonsaiOak,,
+BonsaiAcacia,BonsaiOak,Cactus,,
+BonsaiJungle,BonsaiOak,Vine,,
+BonsaiRubber,BonsaiJungle,BonsaiSpruce,,
+BonsaiSlimy,Slimeplant,BonsaiJungle,BonsaiRubber,
+Bamboo,BonsaiJungle,Vine,,,Requires mod(s): BiomesOPlenty
+Eyebulb,NetherStoneLily,RedTulip,,,Requires mod(s): BiomesOPlenty
+FloweringVine,OxeyeDaisy,Ivy,,,Requires mod(s): BiomesOPlenty
+Glowflower,NetherStoneLily,Dandelion,,,Requires mod(s): BiomesOPlenty
+GlowingCoral,Glowflower,Waterlily,,,Requires mod(s): BiomesOPlenty
+Glowshroom,BlueGlowshroom,GreenGlowshroom,PurpleGlowshroom,,"Requires mod(s): BiomesOPlenty, Natura"
+Ivy,Vine,BonsaiSpruce,,,Requires mod(s): BiomesOPlenty
+Moss,Ivy,FloweringVine,,,Requires mod(s): BiomesOPlenty
+Fertilia,Corium,Corpseplant,,
+Flax,Wheat,AzureBluet,,
+Hemp,Flax,Papyrus,,
+BoPBerry,Poppy,Blackberry,,,Requires mod(s): BiomesOPlenty
+Turnip,Potato,BoPBerry,,,Requires mod(s): BiomesOPlenty
+WildCarrot,Carrot,BoPBerry,,,Requires mod(s): BiomesOPlenty
+Barley,Bamboo,Wheat,,,"Requires mod(s): BiomesOPlenty, Natura"
+Blackberry,Strawberry,Blueberry,,,Requires mod(s): Natura
+Blueberry,AzureBluet,BonsaiOak,,,Requires mod(s): Natura
+Maloberry,OrangeTulip,Blueberry,,,Requires mod(s): Natura
+Raspberry,RedTulip,OxeyeDaisy,,,Requires mod(s): Natura
+SaguaroCactus,Cactus,SandLily,,,Requires mod(s): Natura
+Strawberry,Wheat,Raspberry,,,Requires mod(s): PamsHarvestCraft
+Chilly,Cactus,Cocoa,,
+Coffee,Cocoa,BonsaiAcacia,,
+Cucumber,Melon,Carrot,,
+Grape,Blueberry,Blackberry,,
+Hops,Hemp,Dandelion,,
+Huckleberry,Blackberry,Grape,,
+Lemon,BonsaiOak,BonsaiAcacia,,
+Onion,Allium,Carrot,,
+SugarBeet,SugarCane,Allium,,
+Tea,Blueberry,BonsaiJungle,,,Requires mod(s): Natura
+Tomato,Onion,RedTulip,,
+Dayflower,AzureBluet,BlueOrchid,,
+Malaxia,OrangeTulip,Pumpkin,StoneLily,
+Plumbshade,AzureBluet,Malaxia,BlackGraniteLily,
+Silviscus,Cassitine,Malaxia,MarbleLily,
+Cassitine,Malaxia,StoneLily,MarbleLily,
+StickyCane,BonsaiJungle,SugarCane,,
+PurpleTulip,RedTulip,BlueOrchid,,
+Necrobloom,Spidernip,PurpleTulip,,
+Argentia,Plumbilia,Tine,,
+Auronia,Plumbilia,Coppon,,
+Bauxia,Galvania,Nickelback,,,Breeding machine only
+BobsYerUncleRanks,Diareed,Olivia,,
+Canola,OxeyeDaisy,Wheat,,
+Coppon,StoneLily,NetherStoneLily,,
+Diareed,Withereed,EvilOre,,
+EvilOre,NetherStoneLily,SoulSandLily,,
+Ferrofern,StoneLily,BlackGraniteLily,,
+Galvania,Tine,Ferrofern,,
+Thiosulfine,Galvania,Plumbilia,,
+Garnydinia,Diareed,RedStraw,,,Breeding machine only
+Glowheat,Glowflower,Wheat,,,Requires mod(s): BiomesOPlenty
+GodOfThunder,BobsYerUncleRanks,Withereed,,,Breeding machine only
+Indigo,Dayflower,BlueOrchid,,
+Iridine,Scheelinium,Platina,,,Breeding machine only
+Lazulia,StoneLily,Indigo,,
+Liveroot,Torchberry,BonsaiDarkOak,,,Requires mod(s): TwilightForest
+MagicalNightshade,PrimordialBerry,ManaBean,Cinderpearl,Shimmerleaf,Breeding machine only,"Requires mod(s): Thaumcraft, ThaumicTinkerer"
+Micadia,Tine,Bauxia,,,Breeding machine only
+MilkWart,Corium,Netherwart,,
+Nickelback,Ferrofern,Coppon,,
+OilBerry,SoulSandLily,Withereed,,,Breeding machine only
+Olivia,EndStoneLily,EvilOre,,,Breeding machine only
+Osmianth,Platina,Scheelinium,,,Breeding machine only
+Papyrus,Corium,BonsaiBirch,,
+Platina,Diareed,Rubyne,,,Breeding machine only
+Plumbilia,Coppon,Withereed,,
+Pyrolusium,Nickelback,Bauxia,,
+Reactoria,Titania,GodOfThunder,,,Breeding machine only
+RedStraw,NetherStoneLily,Wheat,,
+Rubyne,RedStraw,Diareed,,
+SaltyRoot,SugarBeet,Canola,,
+Sapphirum,EvilOre,Lazulia,,
+Scheelinium,Titania,Pyrolusium,EndStoneLily,,Breeding machine only
+SpaceFlower,EndStoneLily,Titania,,,Breeding machine only
+Stargatium,Iridine,Trollplant,,,Breeding machine only
+StarWart,Withereed,Titania,GodOfThunder,,Breeding machine only
+Steeleafranks,Torchberry,KnightmetalBerry,,,Requires mod(s): TwilightForest
+Tine,StoneLily,BonsaiSpruce,,
+Titania,Bauxia,RedStraw,,,Breeding machine only
+Transformium,Trollplant,Bauxia,Titania,,Breeding machine only
+Trollplant,Goldfish,Reactoria,Fertilia,,"new MachineBreedingCatalystRequirement().addOreDict(""dustSmallPlutonium241"", 1)","new MachineBreedingCatalystRequirement().addOreDict(""stickRedAlloy"", 64)","new MachineBreedingCatalystRequirement().addItem(new ItemStack(Blocks.brick_block, 5))",Breeding machine only
+Withereed,BasaltLily,BlackGraniteLily,,
+InkBloom,Blackberry,Goldfish,,,Requires mod(s): Natura
+Blazereed,SugarCane,Cinderpearl,,,Requires mod(s): Thaumcraft
+Corium,Wheat,Cocoa,,
+Corpseplant,Zomplant,Eyebulb,,,Requires mod(s): BiomesOPlenty
+Creeperweed,NetherStoneLily,Withereed,SaltyRoot,
+EggPlant,Corium,OxeyeDaisy,,
+Enderbloom,EndStoneLily,Creeperweed,,
+Goldfish,Waterlily,WaterArtichoke,Mandrake,,Requires mod(s): Witchery
+Meatrose,Goldfish,EggPlant,Corium,
+Slimeplant,BlueOrchid,ClayLily,,
+Spidernip,Flax,Hemp,Zomplant,
+Tearstalks,Goldfish,SoulSandLily,NetherStoneLily,
+Zomplant,Withereed,Eyebulb,,,Requires mod(s): BiomesOPlenty
+Blightberry,Maloberry,Raspberry,,,Requires mod(s): Natura
+Duskberry,InkBloom,Blackberry,,,Requires mod(s): Natura
+Skyberry,Dayflower,Blueberry,,,Requires mod(s): Natura
+Stingberry,Thornvine,SaguaroCactus,,,Requires mod(s): Natura
+Cotton,Flax,Hemp,,,Requires mod(s): Natura
+Thornvine,Vine,Cactus,,,Requires mod(s): Natura
+BlueGlowshroom,BlueOrchid,Glowflower,,,"Requires mod(s): BiomesOPlenty, Natura"
+GreenGlowshroom,Cactus,Glowflower,,,"Requires mod(s): BiomesOPlenty, Natura"
+PurpleGlowshroom,Indigo,Glowflower,,,"Requires mod(s): BiomesOPlenty, Natura"
+AluminiumOreBerry,GoldOreBerry,EssenceOreBerry,,,Requires mod(s): TinkerConstruct
+ArditeOreBerry,NetherStoneLily,Coppon,CopperOreBerry,Malaxia,Requires mod(s): TinkerConstruct
+CobaltOreBerry,NetherStoneLily,ArditeOreBerry,Lazulia,GoldOreBerry,Requires mod(s): TinkerConstruct
+CopperOreBerry,Malaxia,BoPBerry,StoneLily,,"Requires mod(s): BiomesOPlenty, TinkerConstruct"
+EssenceOreBerry,Creeperweed,Zomplant,Spidernip,Tearstalks,Requires mod(s): TinkerConstruct
+GoldOreBerry,CopperOreBerry,IronOreBerry,TinOreBerry,,Requires mod(s): TinkerConstruct
+IronOreBerry,TinOreBerry,StoneLily,,,Requires mod(s): TinkerConstruct
+TinOreBerry,Cassitine,BoPBerry,StoneLily,,"Requires mod(s): BiomesOPlenty, TinkerConstruct"
+KnightmetalBerry,IronOreBerry,Torchberry,BonsaiDarkOak,,"Requires mod(s): TinkerConstruct, TwilightForest"
+ThaumiumOreBerry,StoneLily,GoldOreBerry,,,"Requires mod(s): Thaumcraft, TinkerConstruct"
+VoidOreBerry,ThaumiumOreBerry,GoldOreBerry,,,"Requires mod(s): Thaumcraft, TinkerConstruct"
+ThauminiteOreBerry,ThaumiumOreBerry,ManaBean,,,"Requires mod(s): Thaumcraft, ThaumicBases, TinkerConstruct"
+AndesiteLily,StoneLily,ClayLily,,,"Requires mod(s): Botania, Chisel"
+DioriteLily,StoneLily,MarbleLily,,,"Requires mod(s): Botania, Chisel"
+GraniteLily,BlackGraniteLily,RedGraniteLily,,,"Requires mod(s): Botania, Chisel"
+TuffLily,BlackGraniteLily,AndesiteLily,,,"Requires mod(s): Botania, Chisel, EtFuturumRequiem"
+DeepslateLily,TuffLily,BlackGraniteLily,,,"Requires mod(s): Botania, Chisel, EtFuturumRequiem"
+BasaltLily,StoneLily,InkBloom,,
+BlackGraniteLily,StoneLily,BasaltLily,,
+ClayLily,StoneLily,Waterlily,,
+EndStoneLily,StoneLily,Enderbloom,,
+MarbleLily,StoneLily,OxeyeDaisy,,
+NetherStoneLily,StoneLily,Netherwart,,
+RedGraniteLily,StoneLily,Poppy,,
+SandLily,StoneLily,Cactus,,
+SoulSandLily,NetherStoneLily,SandLily,,
+StoneLily,Vine,Pumpkin,,
+Cinderpearl,EmberMoss,GlintWeed,,,"Requires mod(s): Thaumcraft, Witchery"
+ManaBean,Cocoa,Cinderpearl,Shimmerleaf,,Requires mod(s): Thaumcraft
+Shimmerleaf,WhiteTulip,RedStraw,,,Requires mod(s): Thaumcraft
+Torchberry,Glowflower,BoPBerry,,,"Requires mod(s): BiomesOPlenty, TwilightForest"
+Cocoa,Melon,BonsaiJungle,,
+Melon,Pumpkin,BonsaiJungle,,
+Pumpkin,Carrot,SugarCane,,
+RedMushroom,Pumpkin,Poppy,,
+BrownMushroom,Cocoa,RedMushroom,,
+BlueOrchid,Poppy,Waterlily,,
+AzureBluet,Poppy,Potato,,
+RedTulip,Poppy,WhiteTulip,,
+OrangeTulip,RedTulip,Dandelion,,
+PinkTulip,RedTulip,WhiteTulip,,
+WhiteTulip,PinkTulip,OxeyeDaisy,,
+Allium,PinkTulip,PurpleTulip,,
+OxeyeDaisy,AzureBluet,Dandelion,,
+Cactus,SugarCane,Potato,,
+SugarCane,Carrot,Potato,,
+Netherwart,RedMushroom,BrownMushroom,,
+Vine,Pumpkin,BlueOrchid,,
+Waterlily,Vine,SugarCane,,
+Belladonna,PurpleTulip,Huckleberry,,,Requires mod(s): Witchery
+EmberMoss,RedTulip,Moss,,,"Requires mod(s): BiomesOPlenty, Witchery"
+Garlic,Onion,Allium,,,Requires mod(s): Witchery
+GlintWeed,Vine,EmberMoss,,,Requires mod(s): Witchery
+Mandrake,Carrot,Belladonna,,,Requires mod(s): Witchery
+Snowbell,Belladonna,GlintWeed,,,Requires mod(s): Witchery
+SpanishMoss,Moss,EmberMoss,,,Requires mod(s): Witchery
+WaterArtichoke,Waterlily,Hops,,,Requires mod(s): Witchery
+Wolfsbane,WaterArtichoke,Belladonna,,,Requires mod(s): Witchery
